@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:01:15+00:00",
+  "generated_at": "2026-12-07T14:29:08+00:00",
   "keyword_filter": [
     "energiewende",
     "atomkraft",
@@ -145,7 +145,7 @@
       "feed_url": "https://www.energiezukunft.eu/rss/",
       "error": null,
       "items_found": 100,
-      "items_matched": 62
+      "items_matched": 64
     },
     {
       "name": "erneuerbareenergien",
@@ -190,12 +190,12 @@
     {
       "name": "energynews-pro",
       "url": "https://www.energynews.pro",
-      "status": "ok",
-      "method": "feed",
-      "feed_url": "https://www.energynews.pro/feed/",
-      "error": null,
-      "items_found": 30,
-      "items_matched": 2
+      "status": "error",
+      "method": null,
+      "feed_url": null,
+      "error": "HTTPSConnectionPool(host='energynews.pro', port=443): Read timed out. (read timeout=10)",
+      "items_found": 0,
+      "items_matched": 0
     },
     {
       "name": "montelnews",
@@ -235,7 +235,7 @@
       "feed_url": "https://www.windpowermonthly.com/rss",
       "error": null,
       "items_found": 20,
-      "items_matched": 7
+      "items_matched": 8
     },
     {
       "name": "energymonitor",
@@ -255,7 +255,7 @@
       "feed_url": "https://www.euronews.com/rss?level=vertical&name=earth",
       "error": null,
       "items_found": 50,
-      "items_matched": 19
+      "items_matched": 20
     },
     {
       "name": "politico-energy-climate",
@@ -335,7 +335,7 @@
       "feed_url": "https://www.power-technology.com/feed/",
       "error": null,
       "items_found": 10,
-      "items_matched": 3
+      "items_matched": 4
     },
     {
       "name": "energylivenews",
@@ -345,7 +345,7 @@
       "feed_url": "https://www.energylivenews.com/feed/",
       "error": null,
       "items_found": 10,
-      "items_matched": 2
+      "items_matched": 6
     },
     {
       "name": "energy-storage-news",
@@ -368,8 +368,214 @@
       "items_matched": 0
     }
   ],
-  "count": 225,
+  "count": 232,
   "articles": [
+    {
+      "title": "Welsh wind farm delivers £1 million economic boost",
+      "teaser": "More than 80p in every £1 spent on the civil engineering work stays in the country The post Welsh wind farm delivers £1 million economic boost appeared first on Energy Live News .",
+      "link": "https://www.energylivenews.com/2026/12/07/welsh-wind-farm-delivers-1-million-economic-boost/",
+      "source": "energylivenews",
+      "published": "2026-12-07T14:00:00+00:00",
+      "matched_keywords": [
+        "wind farm"
+      ]
+    },
+    {
+      "title": "Energiewende am besten mit bewährten Technologien umsetzbar",
+      "teaser": "Eine für die Europäische Kommission erstellte Studie wägt das Potenzial bewährter Technologien wie Photovoltaik und Windkraft gegenüber disruptiven Technologien ab. Letztere stehen zwar oft im politischen und medialen Fokus und haben teils…",
+      "link": "https://www.pv-magazine.de/2026/12/07/energiewende-am-besten-mit-bewaehrten-technologien-umsetzbar/",
+      "source": "pv-magazine-de",
+      "published": "2026-12-07T13:02:00+00:00",
+      "matched_keywords": [
+        "energiewende",
+        "photovoltaik",
+        "windkraft"
+      ]
+    },
+    {
+      "title": "Tata Projects wins POWERGRID HVDC award worth over $430m",
+      "teaser": "Tata Projects has been awarded a contract valued at more than Rs40bn ($430m) by Power Grid Corporation of India (POWERGRID) for the development of a high-voltage direct current (HVDC) transmission and substation civil works package.",
+      "link": "https://www.power-technology.com/news/tata-projects-wins-powergrid-hvdc-award/",
+      "source": "power-technology",
+      "published": "2026-12-07T12:08:42+00:00",
+      "matched_keywords": [
+        "power grid"
+      ]
+    },
+    {
+      "title": "Scottish Government urged to ringfence onshore renewables business rates",
+      "teaser": "A coalition of energy leaders want to see the 100% devolution of business rates The post Scottish Government urged to ringfence onshore renewables business rates appeared first on Energy Live News .",
+      "link": "https://www.energylivenews.com/2026/12/07/scottish-government-urged-to-ringfence-onshore-renewables-business-rates/",
+      "source": "energylivenews",
+      "published": "2026-12-07T12:00:00+00:00",
+      "matched_keywords": [
+        "renewable"
+      ]
+    },
+    {
+      "title": "Trinasolar bringt neue 500-Watt-Module für Photovoltaik-Dachanlagen nach Europa",
+      "teaser": "Die „NEG10R“-Serie ist bereits die dritte Generation von „Vertex S+“-Modulen. Sie weisen einen Wirkungsgrad von bis zu 24,4 Prozent auf und bringen bis zu 510 Watt Leistung.",
+      "link": "https://www.pv-magazine.de/2026/12/07/trinasolar-bringt-neue-500-watt-module-fuer-photovoltaik-dachanlagen-nach-europa/",
+      "source": "pv-magazine-de",
+      "published": "2026-12-07T11:25:00+00:00",
+      "matched_keywords": [
+        "photovoltaik"
+      ]
+    },
+    {
+      "title": "Vestas turbine blade breaks at Dutch offshore wind farm",
+      "teaser": "A blade broke off a Vestas V236-15.0MW turbine during operation at an offshore wind farm in the Dutch North Sea.",
+      "link": "https://www.windpowermonthly.com/article/1976988/vestas-turbine-blade-breaks-dutch-offshore-wind-farm",
+      "source": "windpowermonthly",
+      "published": "2026-12-07T10:45:18+00:00",
+      "matched_keywords": [
+        "wind farm"
+      ]
+    },
+    {
+      "title": "Ameren Missouri submits proposals for new battery and solar projects",
+      "teaser": "Ameren Missouri has filed for regulatory approval to develop four battery storage sites and two solar facilities across the state.",
+      "link": "https://www.power-technology.com/news/ameren-missouri-proposals-battery-solar-projects/",
+      "source": "power-technology",
+      "published": "2026-12-07T10:42:53+00:00",
+      "matched_keywords": [
+        "battery storage",
+        "solar"
+      ]
+    },
+    {
+      "title": "Minimum community fund level for renewable energy projects increased",
+      "teaser": "Local areas hosting onshore projects are set to receive greater and longer-lasting benefits The post Minimum community fund level for renewable energy projects increased appeared first on Energy Live News .",
+      "link": "https://www.energylivenews.com/2026/12/07/minimum-community-fund-level-for-renewable-energy-projects-increased/",
+      "source": "energylivenews",
+      "published": "2026-12-07T10:00:00+00:00",
+      "matched_keywords": [
+        "renewable"
+      ]
+    },
+    {
+      "title": "Leag Clean Power und Sungrow realisieren 4000 Megawattstunden-Speicher in Boxberg",
+      "teaser": "Die „GigaBattery Boxberg 1000“ soll ab August 2027 gebaut werden. Die Inbetriebnahme des 4-Stunden-Speichers ist für Oktober 2028 geplant.",
+      "link": "https://www.pv-magazine.de/2026/12/07/leag-clean-power-und-sungrow-realisieren-4000-megawattstunden-speicher-in-boxberg/",
+      "source": "pv-magazine-de",
+      "published": "2026-12-07T09:53:54+00:00",
+      "matched_keywords": [
+        "speicher"
+      ]
+    },
+    {
+      "title": "Hartlepool project first to enter UK Advanced Nuclear Pipeline",
+      "teaser": "X-energy and Centrica's Hartlepool plan wins in principle government endorsement for up to 12 advanced modular reactors The post Hartlepool project first to enter UK Advanced Nuclear Pipeline appeared first on Energy Live News .",
+      "link": "https://www.energylivenews.com/2026/12/07/hartlepool-project-first-to-enter-uk-advanced-nuclear-pipeline/",
+      "source": "energylivenews",
+      "published": "2026-12-07T09:00:00+00:00",
+      "matched_keywords": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Wenn man FID-Frist verpasst – Batteriespeicher-Wirtschaftlichkeit unter AgNes-Regeln",
+      "teaser": "Viele Projektentwickler von Batteriespeichern versuchen, die finale Investitionsentscheidung bis Ende des Jahres zu erreichen. Doch was geschieht, wenn es nicht klappt? Henriette Weser und Xenia Ritzkowsky von Enervis erklären, welche…",
+      "link": "https://www.pv-magazine.de/2026/12/07/wenn-die-fid-frist-verstreicht-und-die-unsicherheit-bleibt/",
+      "source": "pv-magazine-de",
+      "published": "2026-12-07T08:45:00+00:00",
+      "matched_keywords": [
+        "speicher"
+      ]
+    },
+    {
+      "title": "TerraPower novel reactor is a big test for the nuclear revival",
+      "teaser": "Earlier this year, TerraPower did something rare in 21st-century America: It began building a new nuclear power plant. After years of development, the Bill Gates–backed company in March received the green light from the U.S. Nuclear…",
+      "link": "https://www.canarymedia.com/articles/nuclear/terrapower-novel-reactor-nuclear-revival",
+      "source": "canarymedia",
+      "published": "2026-12-07T08:30:00+00:00",
+      "matched_keywords": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "New England’s offshore wind dreams stalled. Can Canada help?",
+      "teaser": "Offshore wind was supposed to anchor New England’s clean energy future. Then, an inauspicious mix of Trump administration hostility and economic forces brought progress to a standstill, leaving the region’s decarbonization goals in the…",
+      "link": "https://www.canarymedia.com/articles/offshore-wind/canada-offshore-wind-development",
+      "source": "canarymedia",
+      "published": "2026-12-07T08:30:00+00:00",
+      "matched_keywords": [
+        "decarbon"
+      ]
+    },
+    {
+      "title": "Zeevonk wind farm receives $227m EIB support for phase 1",
+      "teaser": "The European Investment Bank (EIB) is lending €210m ($227m) towards the first phase of the Zeevonk offshore wind farm in the Netherlands.",
+      "link": "https://www.energymonitor.ai/news/zeevonk-receives-227m-eib-support/",
+      "source": "energymonitor",
+      "published": "2026-12-07T08:12:05+00:00",
+      "matched_keywords": [
+        "wind farm"
+      ]
+    },
+    {
+      "title": "Durchs Nadelöhr ins Netz",
+      "teaser": "Wer über Batteriespeicher an Solarparks spricht, landet schnell bei der Frage: Was erlaubt das Förderrecht? Die größte Hürde ist aber oft nicht die Förderung, sondern der Zugang zum Netz. Damit rückt ein bislang unterschätzter…",
+      "link": "https://www.pv-magazine.de/2026/12/07/durchs-nadeloehr-ins-netz/",
+      "source": "pv-magazine-de",
+      "published": "2026-12-07T08:10:00+00:00",
+      "matched_keywords": [
+        "förderung",
+        "speicher"
+      ]
+    },
+    {
+      "title": "A collapsed polar vortex and 45C heat: How El Niño hits Europe differently from rest of the world",
+      "teaser": "Climate change has made an El Niño event as powerful as this year’s around six times more likely, researchers say.",
+      "link": "https://www.euronews.com/2026/12/07/a-collapsed-polar-vortex-and-45c-heat-how-el-nino-hits-europe-differently-from-rest-of-the",
+      "source": "euronews-green",
+      "published": "2026-12-07T06:02:20+00:00",
+      "matched_keywords": [
+        "climate"
+      ]
+    },
+    {
+      "title": "Bundesregierung schröpft Gelder für Umwelt- und Klimaschutz",
+      "teaser": "Der Bundestag hat den Haushalt 2027 verabschiedet. Der BNW durchleuchtet die Posten des Sondervermögens Infrastruktur und Klimaschutz sowie des Klima- und Transformationsfonds und klassifiziert ihre Übereinstimmung mit dem Klimaziel 2045.",
+      "link": "https://www.energiezukunft.eu/wirtschaft/bundesregierung-schroepft-gelder-fuer-umwelt-und-klimaschutz",
+      "source": "energiezukunft",
+      "published": "2026-12-07T05:05:00+00:00",
+      "matched_keywords": [
+        "klima",
+        "klimaschutz"
+      ]
+    },
+    {
+      "title": "OpenAI wegen Klimaauswirkungen mit UN-Beschwerde konfrontiert",
+      "teaser": "Die Umweltorganisation ClientEarth und der Think-and-Do-Tank Leitmotiv haben beim Menschenrechtsrat der Vereinten Nationen (UNHRC) eine Beschwerde zu den Klimaauswirkungen von OpenAI eingereicht.",
+      "link": "https://www.energiezukunft.eu/klimakrise/openai-wegen-klimaauswirkungen-mit-un-beschwerde-konfrontiert",
+      "source": "energiezukunft",
+      "published": "2026-12-07T05:00:00+00:00",
+      "matched_keywords": [
+        "klima"
+      ]
+    },
+    {
+      "title": "Zu wenig Naturwälder in Deutschland",
+      "teaser": "Naturwälder sind wertvolle Helfer in der Klimaanpassung und Räume biologischer Vielfalt. Doch noch immer bleibt zu wenig Waldfläche in Deutschland von Sägen unberührt. NABU und BUND fordern einen wirksamen Schutz wilder Wälder.",
+      "link": "https://www.energiezukunft.eu/umweltschutz/waldbiodiversitaet-zu-wenig-naturwaelder-in-deutschland",
+      "source": "energiezukunft",
+      "published": "2026-12-07T05:00:00+00:00",
+      "matched_keywords": [
+        "klima"
+      ]
+    },
+    {
+      "title": "Heating is going infrared – and it’s saving 73% electricity",
+      "teaser": "Three blocks of flats are swapping gas boilers for infrared heating and rooftop solar as social landlords look beyond heat pumps The post Heating is going infrared &#8211; and it&#8217;s saving 73% electricity appeared first on Energy Live…",
+      "link": "https://www.energylivenews.com/2026/12/07/heating-is-going-infrared-and-its-saving-73-electricity/",
+      "source": "energylivenews",
+      "published": "2026-12-07T04:00:00+00:00",
+      "matched_keywords": [
+        "heat pump",
+        "solar"
+      ]
+    },
     {
       "title": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
       "teaser": "EQT chief executive says Trump’s decision to block offshore wind farms was a catalyst for landmark US permitting deal",
@@ -485,47 +691,6 @@
       ]
     },
     {
-      "title": "Familienunternehmen bringt 80,5 Megawattstunden-Graustromspeicher ans Netz",
-      "teaser": "Die mittelständische Unternehmensgruppe Energiebauern baut damit ihren Bestand an großen Batteriespeichern auf mehr als 640 Megawattstunden aus. Sie plant weitere Investitionen in den nächsten zwei Jahren.",
-      "link": "https://www.pv-magazine.de/2026/12/04/familienunternehmen-bringt-805-megawattstunden-graustromspeicher-ans-netz/",
-      "source": "pv-magazine-de",
-      "published": "2026-12-04T11:33:43+00:00",
-      "matched_keywords": [
-        "speicher"
-      ]
-    },
-    {
-      "title": "L'Argentine ouvre des procédures de sanction contre Subsea 7 et trois fonds",
-      "teaser": null,
-      "link": "https://energynews.pro/largentine-ouvre-des-procedures-de-sanction-contre-subsea-7-et-trois-fonds",
-      "source": "energynews-pro",
-      "published": "2026-12-04T11:32:03+00:00",
-      "matched_keywords": [
-        "sanction"
-      ]
-    },
-    {
-      "title": "World’s largest floating offshore wind farm approved",
-      "teaser": "Scotland's 3.6GW Ossian project could generate enough electricity to power six million homes The post World’s largest floating offshore wind farm approved appeared first on Energy Live News .",
-      "link": "https://www.energylivenews.com/2026/12/04/worlds-largest-floating-offshore-wind-farm-approved/",
-      "source": "energylivenews",
-      "published": "2026-12-04T10:00:00+00:00",
-      "matched_keywords": [
-        "wind farm"
-      ]
-    },
-    {
-      "title": "Maxsolar und Incommodities schließen 7-Jahres-Hybrid-PPA ab",
-      "teaser": "Die Vereinbarung soll Anfang 2028 wirksam werden. Es handelt sich um einen Pay-as-injected-Hybrid-PPA für ein Photovoltaik-Kraftwerk mit 69 Megawatt sowie einen Batteriespeicher mit 30 Megawatt Leistung und 60 Megawattstunden Kapazität am…",
-      "link": "https://www.pv-magazine.de/2026/12/04/maxsolar-und-incommodities-schliessen-7-jahres-hybrid-ppa-ab/",
-      "source": "pv-magazine-de",
-      "published": "2026-12-04T09:51:10+00:00",
-      "matched_keywords": [
-        "photovoltaik",
-        "speicher"
-      ]
-    },
-    {
       "title": "Statkraft signs agreement for UK’s offshore wind farm",
       "teaser": "Statkraft has signed a power purchase agreement (PPA) with UK’s Norfolk Vanguard East, covering around 345MW of its offshore wind farm's expected capacity.",
       "link": "https://www.energymonitor.ai/news/statkraft-agreement-offshore-wind-farm/",
@@ -547,16 +712,6 @@
       ]
     },
     {
-      "title": "Biodiversität in Solarparks als Akzeptanzfaktor: Proaktives Handeln sollte Standard sein",
-      "teaser": "Ein Solarpark kann genug Strom erzeugen, um tausende Haushalte zu versorgen – und trotzdem von der benachbarten Gemeinde abgelehnt werden. Dieser scheinbare Widerspruch stellt die Solarbranche immer wieder vor Herausforderungen:…",
-      "link": "https://www.pv-magazine.de/2026/12/04/biodiversitaet-in-solarparks-als-akzeptanzfaktor-proaktives-handeln-sollte-standard-sein/",
-      "source": "pv-magazine-de",
-      "published": "2026-12-04T08:45:00+00:00",
-      "matched_keywords": [
-        "forderung"
-      ]
-    },
-    {
       "title": "Zelestra secures $754m financing for three Texas solar projects",
       "teaser": "Renewable energy company Zelestra has obtained $754m in green project financing credit facilities from HSBC and Natixis CIB to support the development of three solar power projects in Texas, US, with a combined capacity of 489MW.",
       "link": "https://www.power-technology.com/news/zelestra-754m-financing-texas-solar-projects/",
@@ -565,16 +720,6 @@
       "matched_keywords": [
         "renewable",
         "solar"
-      ]
-    },
-    {
-      "title": "NANO Nuclear et l'Université de l'Illinois achèvent des audits avec la NRC",
-      "teaser": null,
-      "link": "https://energynews.pro/nano-nuclear-et-luniversite-de-lillinois-achevent-des-audits-avec-la-nrc",
-      "source": "energynews-pro",
-      "published": "2026-12-04T05:49:43+00:00",
-      "matched_keywords": [
-        "nuclear"
       ]
     },
     {
@@ -598,26 +743,6 @@
       ]
     },
     {
-      "title": "BEE und BDEW dringen auf schnelle Verabschiedung von EEG-Novelle und Netzpaket",
-      "teaser": "Anscheinend mehren sich die Zeichen, dass das Bundeswirtschaftsministerium die Gesetzentwürfe nochmals verzögern könnte. Eine weitere Verschiebung der abschließenden Beratungen in Bundestag und Bundesrat würde vor allem die…",
-      "link": "https://www.pv-magazine.de/2026/12/03/bee-und-bdew-dringen-auf-schnelle-verabschiedung-von-eeg-novelle-und-netzpaket/",
-      "source": "pv-magazine-de",
-      "published": "2026-12-03T15:38:02+00:00",
-      "matched_keywords": [
-        "eeg"
-      ]
-    },
-    {
-      "title": "Erste Energy Sharing-Projekte in Deutschland umgesetzt",
-      "teaser": "Drei Photovoltaik-Projekte, eines davon verteilnetzübergreifend, setzen erstmals das Energy Sharing nach Paragraf 42 c des Energiewirtschaftsgesetzes um. Genutzt wird nicht das von der Bundesnetzagentur präferierte Dienstleistungsmodell,…",
-      "link": "https://www.pv-magazine.de/2026/12/03/erste-energy-sharing-projekte-in-deutschland-umgesetzt/",
-      "source": "pv-magazine-de",
-      "published": "2026-12-03T14:37:09+00:00",
-      "matched_keywords": [
-        "photovoltaik"
-      ]
-    },
-    {
       "title": "Companies charged over safety breaches after wind turbine fire probe",
       "teaser": "The operator and the developer behind an onshore wind farm in Australia have been charged by a regional authority over alleged safety breaches following an investigation into a turbine fire.",
       "link": "https://www.windpowermonthly.com/article/1976787/companies-charged-safety-breaches-wind-turbine-fire-probe",
@@ -625,16 +750,6 @@
       "published": "2026-12-03T11:40:26+00:00",
       "matched_keywords": [
         "wind farm"
-      ]
-    },
-    {
-      "title": "TotalEnergies to acquire Enerparc solar assets in Germany",
-      "teaser": "TotalEnergies agreed to acquire assets from Enerparc as part of the latter’s insolvency proceedings, increasing its presence in Germany.",
-      "link": "https://www.power-technology.com/news/totalenergies-acquire-enerparc-solar-assets/",
-      "source": "power-technology",
-      "published": "2026-12-03T10:55:19+00:00",
-      "matched_keywords": [
-        "solar"
       ]
     },
     {
@@ -703,16 +818,6 @@
       ]
     },
     {
-      "title": "How to make the right choices for heating",
-      "teaser": "Europe wants more heat pumps. Are we looking at the whole picture?",
-      "link": "https://www.politico.eu/sponsored-content/how-to-make-the-right-choices-for-heating/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "politico-energy-climate",
-      "published": "2026-12-03T04:00:00+00:00",
-      "matched_keywords": [
-        "heat pump"
-      ]
-    },
-    {
       "title": "Make the EU ETS work for affordable energy",
       "teaser": "The EU ETS review should protect households from rising heating bills, keep electricity affordable for industry and secure predictable funding for investment in cleaner energy.",
       "link": "https://www.politico.eu/sponsored-content/make-the-eu-ets-work-for-affordable-energy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -720,6 +825,16 @@
       "published": "2026-12-03T04:00:00+00:00",
       "matched_keywords": [
         "ets"
+      ]
+    },
+    {
+      "title": "How to make the right choices for heating",
+      "teaser": "Europe wants more heat pumps. Are we looking at the whole picture?",
+      "link": "https://www.politico.eu/sponsored-content/how-to-make-the-right-choices-for-heating/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "politico-energy-climate",
+      "published": "2026-12-03T04:00:00+00:00",
+      "matched_keywords": [
+        "heat pump"
       ]
     },
     {
@@ -901,16 +1016,6 @@
       "link": "https://www.energymonitor.ai/news/hsbc-am-unveils-vantura-energy/",
       "source": "energymonitor",
       "published": "2026-11-30T09:17:08+00:00",
-      "matched_keywords": [
-        "renewable"
-      ]
-    },
-    {
-      "title": "Australia launches 5GW renewable energy tender for NEM regions",
-      "teaser": "Australia opens a CIS tender seeking up to 5GW of additional renewable power generation across NEM regions, excluding New South Wales.",
-      "link": "https://www.energymonitor.ai/news/australia-launches-5gw-cis-tender/",
-      "source": "energymonitor",
-      "published": "2026-11-30T08:33:44+00:00",
       "matched_keywords": [
         "renewable"
       ]
@@ -2220,37 +2325,6 @@
       ]
     },
     {
-      "title": "‚Arten sterben aus, Lebensräume verschwinden‘",
-      "teaser": "Vier Jahre nach dem Weltnaturabkommen schreitet der Verlust von Arten und Lebensräumen weiter voran. Zum Auftakt der UN-Biodiversitätskonferenz fordern Umweltverbände wirksameren Naturschutz und ein Ende naturzerstörender Subventionen.",
-      "link": "https://www.energiezukunft.eu/umweltschutz/arten-sterben-aus-lebensraeume-verschwinden",
-      "source": "energiezukunft",
-      "published": "2026-10-19T05:00:00+00:00",
-      "matched_keywords": [
-        "subvention"
-      ]
-    },
-    {
-      "title": "What's up with Pennsylvania's hydrogen hubs?",
-      "teaser": "This article was originally published by Inside Climate News , a nonprofit, nonpartisan news organization that covers climate, energy, and the environment. Sign up for its newsletter. Three years ago, hydrogen seemed poised for a…",
-      "link": "https://www.canarymedia.com/articles/hydrogen/whats-up-with-pennsylvanias-hydrogen-hubs",
-      "source": "canarymedia",
-      "published": "2026-10-15T07:30:00+00:00",
-      "matched_keywords": [
-        "climate",
-        "hydrogen"
-      ]
-    },
-    {
-      "title": "A new class of batteries helps data centers play nicely with the grid",
-      "teaser": "Lithium-ion batteries could do so much for AI data centers and the power grid. They’re cheaper than the fossil-gas turbines that tech giants are building at gigawatt scale for their “AI factories.” They can cushion the cost of building out…",
-      "link": "https://www.canarymedia.com/articles/data-centers/on-energy-ups-battery-grid-interruption",
-      "source": "canarymedia",
-      "published": "2026-10-15T07:30:00+00:00",
-      "matched_keywords": [
-        "power grid"
-      ]
-    },
-    {
       "title": "CLEW Webinar: End to Orbán’s rule? What Hungary’s elections mean for climate and energy policy",
       "teaser": "CLEW Webinar: End to Orbán’s rule? What Hungary’s elections mean for climate and energy policy waiyilam Tue, 24 Mar 2026 - 16:29 8 April 2026 at 16.00-17.30 CEST Berlin Journalists sign-ups are closed&nbsp; Hungarians will head to the…",
       "link": "https://www.cleanenergywire.org/webinar/clew-webinar-end-orbans-rule-what-hungarys-elections-mean-climate-and-energy-policy",
@@ -2301,13 +2375,13 @@
       ]
     },
     {
-      "title": "Folgen des Klimawandels : Der Traum von der weißen Weihnacht ist immer öfter ausgeträumt",
-      "teaser": "Ob es an Weihnachten schneit, hängt laut Experten von mehreren Wetterfaktoren ab. Was Meteorologen zum Fest vorhersagen können, zeigt ein Blick auf die Prognosen des Deutschen Wetterdienstes.",
-      "link": "https://www.tagesspiegel.de/wissen/dpa-folgen-des-klimawandels-der-traum-von-der-weissen-weihnacht-ist-immer-ofter-ausgetraumt-16373660.html",
+      "title": "Israels Hoffnungsträger : Gadi Eisenkot steht als Anti-Bibi für eine neue Ära",
+      "teaser": "Israel bekommt erstmals eine Minderheitsregierung – damit könnte Netanjahus Zeit enden. Eisenkot hat viel vor und steht als neuer Premier vor enormen Herausforderungen. Kann er sie meistern?",
+      "link": "https://www.tagesspiegel.de/internationales/israels-hoffnungstrager-gadi-eisenkot-steht-als-anti-bibi-fur-eine-neue-ara-16375005.html",
       "source": "tagesspiegel-energie",
       "published": null,
       "matched_keywords": [
-        "klima"
+        "forderung"
       ]
     },
     {
@@ -2504,6 +2578,16 @@
       ]
     },
     {
+      "title": "Italian MPs call for data centre rules as opposition grows",
+      "teaser": "(Montel) Italy needs clearer data centre planning rules as local opposition grows, MPs told Montel, while a government party adviser said the response could also test how Italy handles public concerns over future nuclear projects.",
+      "link": "https://www.montelnews.com/news/italian-mps-call-for-data-centre-rules-as-opposition-grows/3277610",
+      "source": "montelnews",
+      "published": null,
+      "matched_keywords": [
+        "nuclear"
+      ]
+    },
+    {
       "title": "Fighting with tied hands: Dutch battery grid fee",
       "teaser": "FOLLOW US X LinkedIn Bluesky Newsletter",
       "link": "https://www.montelnews.com/news/fighting-with-tied-hands-dutch-battery-grid-fee/3273398",
@@ -2545,13 +2629,69 @@
       ]
     },
     {
-      "title": "Water deficits, cold snap to keep Europe’s power prices firm",
-      "teaser": "FOLLOW US X LinkedIn Bluesky Newsletter",
-      "link": "https://www.montelnews.com/news/water-deficits-cold-snap-to-keep-europes-power-prices-firm/3276387",
-      "source": "montelnews",
+      "title": "Analysts doubt relinquished German offshore wind sites can lure developers",
+      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
+      "link": "https://www.rechargenews.com/analysis/analysts-doubt-relinquished-german-offshore-wind-sites-can-lure-developers/2-1-2085063",
+      "source": "rechargenews",
       "published": null,
       "matched_keywords": [
-        "power price"
+        "renewable",
+        "solar"
+      ]
+    },
+    {
+      "title": "Vestas shares slump as latest offshore blade break spooks investors",
+      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
+      "link": "https://www.rechargenews.com/offshore-wind/vestas-shares-slump-as-latest-offshore-blade-break-spooks-investors/2-1-2085023",
+      "source": "rechargenews",
+      "published": null,
+      "matched_keywords": [
+        "renewable",
+        "solar"
+      ]
+    },
+    {
+      "title": "German minister seen jeopardising energy reform compromise",
+      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
+      "link": "https://www.rechargenews.com/policy/german-minister-seen-jeopardising-energy-reform-compromise/2-1-2084910",
+      "source": "rechargenews",
+      "published": null,
+      "matched_keywords": [
+        "renewable",
+        "solar"
+      ]
+    },
+    {
+      "title": "Action needed on opaque aviation objections to UK wind projects, says Vattenfall exec",
+      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
+      "link": "https://www.rechargenews.com/interviews/action-needed-on-opaque-aviation-objections-to-uk-wind-projects-says-vattenfall-exec/2-1-2084604",
+      "source": "rechargenews",
+      "published": null,
+      "matched_keywords": [
+        "renewable",
+        "solar"
+      ]
+    },
+    {
+      "title": "RWE makes new hire for top team in the UK",
+      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
+      "link": "https://www.rechargenews.com/people/rwe-makes-new-hire-for-top-team-in-the-uk/2-1-2084979",
+      "source": "rechargenews",
+      "published": null,
+      "matched_keywords": [
+        "renewable",
+        "solar"
+      ]
+    },
+    {
+      "title": "Vestas hit by new blade break of flagship offshore wind turbine",
+      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
+      "link": "https://www.rechargenews.com/offshore-wind/vestas-hit-by-new-blade-break-of-flagship-offshore-wind-turbine/2-1-2084700",
+      "source": "rechargenews",
+      "published": null,
+      "matched_keywords": [
+        "renewable",
+        "solar"
       ]
     },
     {
@@ -2589,88 +2729,9 @@
       ]
     },
     {
-      "title": "US wind industry finds new love for old foe with Trump BAAJA bill signing",
-      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/onshore-wind/us-wind-industry-finds-new-love-for-old-foe-with-trump-baaja-bill-signing/2-1-2083996",
-      "source": "rechargenews",
-      "published": null,
-      "matched_keywords": [
-        "renewable",
-        "solar"
-      ]
-    },
-    {
       "title": "'A big risk': Chinese turbine exec discusses race against rivals in global wind push",
       "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
       "link": "https://www.rechargenews.com/interviews/a-big-risk-chinese-turbine-exec-discusses-race-against-rivals-in-global-wind-push/2-1-2083972",
-      "source": "rechargenews",
-      "published": null,
-      "matched_keywords": [
-        "renewable",
-        "solar"
-      ]
-    },
-    {
-      "title": "Engie, EDF and Iberdrola all winners in landmark Brazil battery storage auction",
-      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/technology/engie-edf-and-iberdrola-all-winners-in-landmark-brazil-battery-storage-auction/2-1-2083963",
-      "source": "rechargenews",
-      "published": null,
-      "matched_keywords": [
-        "battery storage",
-        "renewable",
-        "solar"
-      ]
-    },
-    {
-      "title": "Vattenfall and CIP take FID on gigascale North Sea wind farm on merchant basis",
-      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/offshore-wind/vattenfall-and-cip-greenlight-gigascale-north-sea-wind-farm-on-merchant-basis/2-1-2083549",
-      "source": "rechargenews",
-      "published": null,
-      "matched_keywords": [
-        "renewable",
-        "solar",
-        "wind farm"
-      ]
-    },
-    {
-      "title": "Gas question looms over Europe's data centre boom, expert says",
-      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/corporate-power/gas-question-looms-over-europes-data-centre-boom-expert-says/2-1-2077459",
-      "source": "rechargenews",
-      "published": null,
-      "matched_keywords": [
-        "renewable",
-        "solar"
-      ]
-    },
-    {
-      "title": "Offshore wind industry backs Germany's site-return plan but urges faster, wider retenders",
-      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/auctions/offshore-wind-industry-backs-germanys-site-return-plan-but-urges-faster-wider-retenders/2-1-2083448",
-      "source": "rechargenews",
-      "published": null,
-      "matched_keywords": [
-        "renewable",
-        "solar"
-      ]
-    },
-    {
-      "title": "How geopolitics changed offshore wind for good and made nations key",
-      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/offshore-wind/how-geopolitics-changed-offshore-wind-for-good-and-made-nations-key/2-1-2083196",
-      "source": "rechargenews",
-      "published": null,
-      "matched_keywords": [
-        "renewable",
-        "solar"
-      ]
-    },
-    {
-      "title": "Vestas installs prototype nacelle for largest-ever onshore wind turbine",
-      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/onshore-wind/vestas-installs-prototype-nacelle-for-its-largest-ever-onshore-wind-turbine/2-1-2083623",
       "source": "rechargenews",
       "published": null,
       "matched_keywords": [
@@ -2716,6 +2777,17 @@
       "title": "New Mingyang CTO reveals his 'first priority' for wind giant",
       "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
       "link": "https://www.rechargenews.com/interviews/new-mingyang-cto-reveals-his-first-priority-for-wind-giant/2-1-2081733",
+      "source": "rechargenews",
+      "published": null,
+      "matched_keywords": [
+        "renewable",
+        "solar"
+      ]
+    },
+    {
+      "title": "Offshore wind industry backs Germany's site-return plan but urges faster, wider retenders",
+      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
+      "link": "https://www.rechargenews.com/auctions/offshore-wind-industry-backs-germanys-site-return-plan-but-urges-faster-wider-retenders/2-1-2083448",
       "source": "rechargenews",
       "published": null,
       "matched_keywords": [
