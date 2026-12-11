@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:58:09+00:00",
+  "generated_at": "2026-12-11T20:19:10+00:00",
   "keyword_filter": [
     "energiewende",
     "atomkraft",
@@ -95,7 +95,7 @@
       "feed_url": null,
       "error": null,
       "items_found": 15,
-      "items_matched": 1
+      "items_matched": 0
     },
     {
       "name": "euractiv-energie",
@@ -125,7 +125,7 @@
       "feed_url": "https://www.pv-magazine.de/feed/",
       "error": null,
       "items_found": 10,
-      "items_matched": 9
+      "items_matched": 10
     },
     {
       "name": "euwid-energie",
@@ -170,12 +170,12 @@
     {
       "name": "dena-newsroom",
       "url": "https://www.dena.de/newsroom",
-      "status": "error",
-      "method": null,
+      "status": "ok",
+      "method": "html",
       "feed_url": null,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "items_found": 0,
-      "items_matched": 0
+      "error": null,
+      "items_found": 15,
+      "items_matched": 6
     },
     {
       "name": "agora-energiewende-news",
@@ -190,12 +190,12 @@
     {
       "name": "energynews-pro",
       "url": "https://www.energynews.pro",
-      "status": "ok",
-      "method": "feed",
-      "feed_url": "https://www.energynews.pro/feed/",
-      "error": null,
-      "items_found": 30,
-      "items_matched": 1
+      "status": "error",
+      "method": null,
+      "feed_url": null,
+      "error": "403 Client Error: Forbidden for url: https://www.energynews.pro/",
+      "items_found": 0,
+      "items_matched": 0
     },
     {
       "name": "montelnews",
@@ -205,7 +205,7 @@
       "feed_url": null,
       "error": null,
       "items_found": 15,
-      "items_matched": 7
+      "items_matched": 9
     },
     {
       "name": "rechargenews",
@@ -235,7 +235,7 @@
       "feed_url": "https://www.windpowermonthly.com/rss",
       "error": null,
       "items_found": 20,
-      "items_matched": 9
+      "items_matched": 11
     },
     {
       "name": "energymonitor",
@@ -265,7 +265,7 @@
       "feed_url": "https://www.politico.eu/section/energy/feed/",
       "error": null,
       "items_found": 31,
-      "items_matched": 14
+      "items_matched": 13
     },
     {
       "name": "ft-energy",
@@ -275,7 +275,7 @@
       "feed_url": "https://www.ft.com/energy?format=rss",
       "error": null,
       "items_found": 25,
-      "items_matched": 6
+      "items_matched": 7
     },
     {
       "name": "reuters-energy",
@@ -325,7 +325,7 @@
       "feed_url": "https://www.canarymedia.com/rss.rss",
       "error": null,
       "items_found": 100,
-      "items_matched": 54
+      "items_matched": 56
     },
     {
       "name": "power-technology",
@@ -335,7 +335,7 @@
       "feed_url": "https://www.power-technology.com/feed/",
       "error": null,
       "items_found": 10,
-      "items_matched": 4
+      "items_matched": 6
     },
     {
       "name": "energylivenews",
@@ -345,7 +345,7 @@
       "feed_url": "https://www.energylivenews.com/feed/",
       "error": null,
       "items_found": 10,
-      "items_matched": 4
+      "items_matched": 5
     },
     {
       "name": "energy-storage-news",
@@ -368,8 +368,286 @@
       "items_matched": 0
     }
   ],
-  "count": 222,
+  "count": 236,
   "articles": [
+    {
+      "title": "Residential solar is down in the US, but a rebound could be coming",
+      "teaser": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. It’s been a tough year for residential solar in the U.S. The industry has faced challenge after challenge since the end of 2025,…",
+      "link": "https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound",
+      "source": "canarymedia",
+      "published": "2026-12-11T17:19:00+00:00",
+      "matched_keywords": [
+        "solar"
+      ]
+    },
+    {
+      "title": "EU approves new sanctions on Russian athletes, ex-fighters, crypto",
+      "teaser": "It is the bloc’s 22nd package of sanctions since Moscow invaded Ukraine in 2022.",
+      "link": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "politico-energy-climate",
+      "published": "2026-12-11T16:17:30+00:00",
+      "matched_keywords": [
+        "sanction"
+      ]
+    },
+    {
+      "title": "Zinc Five will Produktion und Vertrieb von Batteriespeichern in Europa stärken",
+      "teaser": "In Kooperation mit dem Auftragsfertiger Hanza will der US-amerikanische Anbieter von Nickel-Zink-Batteriesystemen in Finnland eine Fertigung aufbauen. Vertrieb, Logistik und Kundenbetreuung soll die Europa-Zentrale in München koordinieren.",
+      "link": "https://www.pv-magazine.de/2026/12/11/zinc-five-will-produktion-und-vertrieb-von-batteriespeichern-in-europa-staerken/",
+      "source": "pv-magazine-de",
+      "published": "2026-12-11T16:16:14+00:00",
+      "matched_keywords": [
+        "speicher"
+      ]
+    },
+    {
+      "title": "Around 50 jobs set to be filled by Scottish workforce for Berwick Bank B wind farm",
+      "teaser": "A three-year construction programme is expected to support a total of 75 site-based roles The post Around 50 jobs set to be filled by Scottish workforce for Berwick Bank B wind farm appeared first on Energy Live News .",
+      "link": "https://www.energylivenews.com/2026/12/11/around-50-jobs-set-to-be-filled-by-scottish-workforce-for-berwick-bank-b-wind-farm/",
+      "source": "energylivenews",
+      "published": "2026-12-11T16:00:00+00:00",
+      "matched_keywords": [
+        "wind farm"
+      ]
+    },
+    {
+      "title": "E-Auto mit Stromtarif und Handelsbonus",
+      "teaser": "Mit bidirektionalen Fahrzeugen am Strommarkt zu handeln, bringt E-Autofahrern schon jetzt finanzielle Vorteile, jedoch nicht, wenn sie gleichzeitig eine Photovoltaikanlage haben. Um Arbitragegeschäfte und die Solarstromeinspeisung zu…",
+      "link": "https://www.pv-magazine.de/2026/12/11/e-auto-mit-stromtarif-und-handelsbonus/",
+      "source": "pv-magazine-de",
+      "published": "2026-12-11T14:51:26+00:00",
+      "matched_keywords": [
+        "photovoltaik"
+      ]
+    },
+    {
+      "title": "UK renews sustainability partnership with Columbia",
+      "teaser": "The two countries will focus on tackling the drivers of deforestation and strengthening climate resilience The post UK renews sustainability partnership with Columbia appeared first on Energy Live News .",
+      "link": "https://www.energylivenews.com/2026/12/11/uk-renews-sustainability-partnership-with-columbia/",
+      "source": "energylivenews",
+      "published": "2026-12-11T13:00:00+00:00",
+      "matched_keywords": [
+        "climate"
+      ]
+    },
+    {
+      "title": "Ørsted’s Sunrise Wind produces first electricity in New York",
+      "teaser": "Sunrise Wind, the 924MW offshore wind farm being developed by Ørsted off the coast of Long Island, has generated its inaugural electricity during commissioning of the project's high-voltage direct current (HVDC) transmission system.",
+      "link": "https://www.power-technology.com/news/orsteds-sunrise-wind-produces-first-electricity/",
+      "source": "power-technology",
+      "published": "2026-12-11T12:30:36+00:00",
+      "matched_keywords": [
+        "wind farm"
+      ]
+    },
+    {
+      "title": "Finaler Countdown für Batterie-Investitionen mit Bestandsschutz",
+      "teaser": "Der Countdown zur Erfüllung der Anforderungen für die finale Investitionsentscheidung (FID) für große Batteriespeicherprojekte läuft. Doch noch sind viele Fragen offen, die sich voraussichtlich erst mit der Veröffentlichung der Festlegung…",
+      "link": "https://www.pv-magazine.de/2026/12/11/finaler-countdown-fuer-batterie-investitionen-mit-bestandsschutz/",
+      "source": "pv-magazine-de",
+      "published": "2026-12-11T12:02:00+00:00",
+      "matched_keywords": [
+        "forderung",
+        "speicher"
+      ]
+    },
+    {
+      "title": "First energy projects connect to grid after major reforms to connections process",
+      "teaser": "The Sanquhar II wind farm in Scotland is among the first of 1,250 projects needed by 2030 The post First energy projects connect to grid after major reforms to connections process appeared first on Energy Live News .",
+      "link": "https://www.energylivenews.com/2026/12/11/first-energy-projects-connect-to-grid-after-major-reforms-to-connections-process/",
+      "source": "energylivenews",
+      "published": "2026-12-11T12:00:00+00:00",
+      "matched_keywords": [
+        "wind farm"
+      ]
+    },
+    {
+      "title": "BESS-as-a-Service als Finanzierungsmodell für Co-Location und Repowering",
+      "teaser": "Der Engpass für Batteriespeicher an Solar- und Windparks ist selten die Technik, sondern die Frage, wer Investition, Betrieb und Ersatzteilrisiko über 10 bis 15 Jahre trägt. BESS-as-a-Service verlagert genau diese Lasten auf den Anbieter…",
+      "link": "https://www.pv-magazine.de/2026/12/11/bess-as-a-service-als-finanzierungsmodell-fuer-co-location-und-repowering/",
+      "source": "pv-magazine-de",
+      "published": "2026-12-11T11:09:05+00:00",
+      "matched_keywords": [
+        "solar",
+        "speicher"
+      ]
+    },
+    {
+      "title": "Household bills could soar under Reform UK’s renewable subsidies idea",
+      "teaser": "The party says it would scrap the government’s renewable energy support if it came into power The post Household bills could soar under Reform UK’s renewable subsidies idea appeared first on Energy Live News .",
+      "link": "https://www.energylivenews.com/2026/12/11/household-bills-could-soar-under-reform-uks-renewable-subsidies-idea/",
+      "source": "energylivenews",
+      "published": "2026-12-11T11:00:00+00:00",
+      "matched_keywords": [
+        "renewable",
+        "subsid"
+      ]
+    },
+    {
+      "title": "South African envoy pitches metals deal in bid for invitation to Trump’s G20",
+      "teaser": "Ambassador Roelf Meyer offers Washington sweeping mineral concessions and up to $31bn worth of LNG purchases",
+      "link": "https://www.ft.com/content/3fcd023e-6dfd-4b60-ba8b-7f2ea4b99f70?syn-25a6b1a6=1",
+      "source": "ft-energy",
+      "published": "2026-12-11T10:53:52+00:00",
+      "matched_keywords": [
+        "lng"
+      ]
+    },
+    {
+      "title": "Uniper und Flower unterzeichnen virtuellen FPA für 96 Megawatt Speicherleistung",
+      "teaser": "Der Vertrag zur Nutzung der Flexibilität aus den Batteriespeichern von Flower in Deutschland hat eine Laufzeit von sieben Jahren. Er startet im April 2028.",
+      "link": "https://www.pv-magazine.de/2026/12/11/uniper-und-flower-unterzeichnen-virtuellen-fpa-fuer-96-megawatt-speicherleistung/",
+      "source": "pv-magazine-de",
+      "published": "2026-12-11T10:42:45+00:00",
+      "matched_keywords": [
+        "speicher"
+      ]
+    },
+    {
+      "title": "Apple signs first offshore wind power deal",
+      "teaser": null,
+      "link": "https://www.windpowermonthly.com/article/1977458/apple-signs-first-offshore-wind-power-deal",
+      "source": "windpowermonthly",
+      "published": "2026-12-11T10:16:09+00:00",
+      "matched_keywords": [
+        "wind power"
+      ]
+    },
+    {
+      "title": "European Energy completes $195m financing for Danish solar and BESS cluster",
+      "teaser": "European Energy has secured €181m ($195m) in project financing for the Holsted and Glejbjerg solar parks in Denmark.",
+      "link": "https://www.power-technology.com/news/european-energy-financing-danish-solar-bess/",
+      "source": "power-technology",
+      "published": "2026-12-11T10:13:14+00:00",
+      "matched_keywords": [
+        "solar"
+      ]
+    },
+    {
+      "title": "This EU country is changing its mind about heat pumps – and it could help cut energy bills by €5,000",
+      "teaser": "“In just one year, we can give millions of Europeans greater control over their energy bills and lasting protection against energy price shocks.”",
+      "link": "https://www.euronews.com/2026/12/11/germanys-attitudes-towards-heat-pumps-are-changing-and-it-could-help-cut-energy-bills-by-5",
+      "source": "euronews-green",
+      "published": "2026-12-11T10:05:39+00:00",
+      "matched_keywords": [
+        "heat pump"
+      ]
+    },
+    {
+      "title": "Wales among UK’s worst for nature as new climate plan takes shape",
+      "teaser": "The new action plan aims to tackle climate change and restore nature The post Wales among UK&#8217;s worst for nature as new climate plan takes shape appeared first on Energy Live News .",
+      "link": "https://www.energylivenews.com/2026/12/11/wales-among-uks-worst-for-nature-as-new-climate-plan-takes-shape/",
+      "source": "energylivenews",
+      "published": "2026-12-11T10:00:00+00:00",
+      "matched_keywords": [
+        "climate"
+      ]
+    },
+    {
+      "title": "Envision Energy connects turbines at Egypt’s Suez Wind Energy project",
+      "teaser": "Envision Energy has announced the installation of all 138 wind turbines at the Suez Wind Energy project in Egypt.",
+      "link": "https://www.power-technology.com/news/envision-energy-connects-turbines-suez-wind/",
+      "source": "power-technology",
+      "published": "2026-12-11T09:54:13+00:00",
+      "matched_keywords": [
+        "wind energy"
+      ]
+    },
+    {
+      "title": "New podcast: Mingyang's black start test | Q3 results | European auctions",
+      "teaser": "Welcome to the Wind Power News Review – hosted by Windpower Monthly senior reporter, Robyn White, and Windpower Monthly reporter, Orlando Jenkinson – along with our regular panellists, Sorcha Versteeg and Shashi Barla.",
+      "link": "https://www.windpowermonthly.com/article/1977457/new-podcast-mingyangs-black-start-test-q3-results-european-auctions",
+      "source": "windpowermonthly",
+      "published": "2026-12-11T09:46:30+00:00",
+      "matched_keywords": [
+        "wind power"
+      ]
+    },
+    {
+      "title": "Voltfang und GAIA planen Co-Location-Batteriespeicher für 500 Megawatt Photovoltaik-Leistung",
+      "teaser": "Die beiden Unternehmen wollen bestehende und in Planung befindliche Solarparks mit Batteriespeichern ausstatten. Auch Co-Location für Windparks sowie Stand-alone-Speicher sind in Planung.",
+      "link": "https://www.pv-magazine.de/2026/12/11/voltfang-und-gaia-planen-co-location-batteriespeicher-fuer-500-megawatt-photovoltaik-leistung/",
+      "source": "pv-magazine-de",
+      "published": "2026-12-11T08:30:00+00:00",
+      "matched_keywords": [
+        "photovoltaik",
+        "speicher"
+      ]
+    },
+    {
+      "title": "Virtual power plants may finally take off under new permitting law",
+      "teaser": "Most of the excitement — and anger — over the new energy permitting law has focused on how it will change the rules for major infrastructure like transmission lines, solar and wind farms, and gas plants and pipelines. But tucked into the…",
+      "link": "https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law",
+      "source": "canarymedia",
+      "published": "2026-12-11T08:30:00+00:00",
+      "matched_keywords": [
+        "solar",
+        "wind farm"
+      ]
+    },
+    {
+      "title": "EVs are winning in Europe, thanks to high gas prices",
+      "teaser": "See more from Canary Media’s ​“Chart of the Week” column . Electric cars are catching on around the world — and the tech just hit a major milestone in Europe. Battery-electric cars outsold purely gasoline-fueled cars in the European Union…",
+      "link": "https://www.canarymedia.com/articles/electric-vehicles/evs-winning-europe-gas-prices-rise",
+      "source": "canarymedia",
+      "published": "2026-12-11T08:30:00+00:00",
+      "matched_keywords": [
+        "gas price"
+      ]
+    },
+    {
+      "title": "Where Trump and Democrats could compromise on US energy policy",
+      "teaser": "Ernest Moniz, former US energy secretary and Iran nuclear deal architect, discusses the implications of the midterm blue wave",
+      "link": "https://www.ft.com/content/293169d2-7f91-4d49-b0d6-e1d0df39c964?syn-25a6b1a6=1",
+      "source": "ft-energy",
+      "published": "2026-12-11T08:07:44+00:00",
+      "matched_keywords": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Masdar named preferred bidder for $2.98bn solar park in Dubai",
+      "teaser": "DEWA has announced the selection of Masdar as the preferred bidder for the seventh phase of the Mohammed bin Rashid Al Maktoum Solar Park.",
+      "link": "https://www.power-technology.com/news/masdar-preferred-bidder-solar-park-dubai/",
+      "source": "power-technology",
+      "published": "2026-12-11T08:07:20+00:00",
+      "matched_keywords": [
+        "solar"
+      ]
+    },
+    {
+      "title": "pv magazine highlight top innovation für Ziehl: Mehr Gewerbe-Photovoltaik am begrenzten Netzanschluss",
+      "teaser": "Die Energieflussrelais von Ziehl überwachen die Einspeiseleistung am Netzanschlusspunkt und können bei Überschreitung des vereinbarten Limits eine schnelle Abschaltung auslösen. Die neue Generation ist auch für Mittelspannungsanlagen…",
+      "link": "https://www.pv-magazine.de/2026/12/11/pv-magazine-highlight-top-innovation-fuer-ziehl-mehr-gewerbe-photovoltaik-am-begrenzten-netzanschluss/",
+      "source": "pv-magazine-de",
+      "published": "2026-12-11T08:03:00+00:00",
+      "matched_keywords": [
+        "photovoltaik",
+        "pv"
+      ]
+    },
+    {
+      "title": "Qair, CATL sign contracts for 200MW/800MWh Polish battery projects",
+      "teaser": "Renewable energy company Qair has signed battery supply contracts with Chinese battery maker CATL for two Polish battery storage projects, totalling 200MW of capacity and providing over 800MWh of storage.",
+      "link": "https://www.power-technology.com/news/qair-catl-contracts-200mw-800mwh-polish-battery/",
+      "source": "power-technology",
+      "published": "2026-12-11T07:20:51+00:00",
+      "matched_keywords": [
+        "battery storage",
+        "renewable"
+      ]
+    },
+    {
+      "title": "Studie stützt Kohleausstieg 2030 in Nordrhein-Westfalen",
+      "teaser": "Wirtschaftsvertreter stellen den Kohleausstieg 2030 in NRW infrage. Eine neue landeseigene Studie hält ihn weiterhin für machbar – wenn Reserven, Speicher und flexible Erzeugung im entscheidenden Winter 2030/31 bereitstehen.",
+      "link": "https://www.energiezukunft.eu/politik/studie-stuetzt-kohleausstieg-2030-in-nordrhein-westfalen",
+      "source": "energiezukunft",
+      "published": "2026-12-11T05:00:00+00:00",
+      "matched_keywords": [
+        "kohleausstieg",
+        "speicher"
+      ]
+    },
     {
       "title": "Tata Power warns Chinese controls could disrupt India’s solar ambitions",
       "teaser": "Beijing’s plan to limit technology exports could drive up costs of wafer production",
@@ -381,16 +659,6 @@
       ]
     },
     {
-      "title": "La Suède subventionne Meva Energy pour remplacer le gaz fossile d'Elcowire",
-      "teaser": null,
-      "link": "https://energynews.pro/la-suede-subventionne-meva-energy-pour-remplacer-le-gaz-fossile-delcowire",
-      "source": "energynews-pro",
-      "published": "2026-12-10T21:46:56+00:00",
-      "matched_keywords": [
-        "subvention"
-      ]
-    },
-    {
       "title": "Österreich beschließt EAG-Reform und neues Fördermodell",
       "teaser": "Mit Hilfe der Grünen hat die Regierung in Wien ihre zentralen Energievorhaben auf den Weg bringen können. Sie spricht vom Start einer „Speicheroffensive“, was man beim PV&#38;B Austria allerdings nicht teilt. Europäische…",
       "link": "https://www.pv-magazine.de/2026/12/10/oesterreich-beschliesst-eag-reform-und-neues-foerdermodell/",
@@ -399,16 +667,6 @@
       "matched_keywords": [
         "pv",
         "speicher"
-      ]
-    },
-    {
-      "title": "Floating platform technology leads waste retrieval at nuclear site",
-      "teaser": "Emptying the storage ponds is one of the biggest priorities at Sellafield The post Floating platform technology leads waste retrieval at nuclear site appeared first on Energy Live News .",
-      "link": "https://www.energylivenews.com/2026/12/10/floating-platform-technology-leads-waste-retrieval-at-nuclear-site/",
-      "source": "energylivenews",
-      "published": "2026-12-10T16:00:00+00:00",
-      "matched_keywords": [
-        "nuclear"
       ]
     },
     {
@@ -444,16 +702,6 @@
       ]
     },
     {
-      "title": "Renewable contract cancellations could add £18.8bn to annual energy costs",
-      "teaser": "Scrapping renewable energy contracts could leave households paying nearly £400 more a year The post Renewable contract cancellations could add £18.8bn to annual energy costs appeared first on Energy Live News .",
-      "link": "https://www.energylivenews.com/2026/12/10/renewable-contract-cancellations-could-add-18-8bn-to-annual-energy-costs/",
-      "source": "energylivenews",
-      "published": "2026-12-10T13:00:00+00:00",
-      "matched_keywords": [
-        "renewable"
-      ]
-    },
-    {
       "title": "Masdar signs PPA for 400MW floating solar plant in Malaysia",
       "teaser": "Renewable energy developer Masdar has signed a power purchase agreement (PPA) with Syarikat SESCO, the operations arm of Sarawak Energy, to build a 400MW floating solar photovoltaic (PV) plant in Sarawak, Malaysia.",
       "link": "https://www.power-technology.com/news/masdar-ppa-400mw-floating-solar-plant-sarawak/",
@@ -463,26 +711,6 @@
         "pv",
         "renewable",
         "solar"
-      ]
-    },
-    {
-      "title": "Where Trump and Democrats could compromise on US energy policy",
-      "teaser": "Ernest Moniz, former US energy secretary and Iran nuclear deal architect, discusses the implications of the midterm blue wave",
-      "link": "https://www.ft.com/content/293169d2-7f91-4d49-b0d6-e1d0df39c964?syn-25a6b1a6=1",
-      "source": "ft-energy",
-      "published": "2026-12-10T12:00:10+00:00",
-      "matched_keywords": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "Football clubs risk going bust if they can’t adapt to climate change",
-      "teaser": "Extreme weather, rising insurance costs and repeated fixture disruption are putting a strain on finances The post Football clubs risk going bust if they can’t adapt to climate change appeared first on Energy Live News .",
-      "link": "https://www.energylivenews.com/2026/12/10/football-clubs-risk-going-bust-if-they-cant-adapt-to-climate-change/",
-      "source": "energylivenews",
-      "published": "2026-12-10T12:00:00+00:00",
-      "matched_keywords": [
-        "climate"
       ]
     },
     {
@@ -496,16 +724,6 @@
       ]
     },
     {
-      "title": "Photovoltaik auf dem Dach – warum die Gebäudeversicherung oft hinterherhinkt",
-      "teaser": "Auf deutschen Wohngebäuden entstehen weiterhin in großem Tempo neue Solaranlagen. Was oft zu kurz kommt, ist die Frage, ob die Wohngebäudeversicherung die Anlage überhaupt trägt – und welche Lücken bleiben, wenn sie es tut. Wer erst nach…",
-      "link": "https://www.pv-magazine.de/2026/12/10/photovoltaik-auf-dem-dach-warum-die-gebaeudeversicherung-oft-hinterherhinkt/",
-      "source": "pv-magazine-de",
-      "published": "2026-12-10T11:19:00+00:00",
-      "matched_keywords": [
-        "photovoltaik"
-      ]
-    },
-    {
       "title": "Omterra wind chief Philip reappointed for five more years",
       "teaser": "Siemens Energy has reappointed three leaders of its wind turbine manufacturing subsidiary Omterra – formerly Siemens Gamesa – to its executive board, including CEO Vinod Philip.",
       "link": "https://www.windpowermonthly.com/article/1977355/omterra-wind-chief-philip-reappointed-five-years",
@@ -516,17 +734,6 @@
       ]
     },
     {
-      "title": "Wales set to drop 2035 renewable power target",
-      "teaser": "A new energy strategy will focus on carbon emissions and green power projects The post Wales set to drop 2035 renewable power target appeared first on Energy Live News .",
-      "link": "https://www.energylivenews.com/2026/12/10/wales-set-to-drop-2035-renewable-power-target/",
-      "source": "energylivenews",
-      "published": "2026-12-10T11:00:00+00:00",
-      "matched_keywords": [
-        "emission",
-        "renewable"
-      ]
-    },
-    {
       "title": "‘Capability is there – but European OEMs yet to commercialise black start technology’",
       "teaser": "European wind turbine manufacturers have developed the underlying capabilities for black start technology but are lagging behind Chinese competitors in packaging and commercialising solutions in this area, a renewable energy industry…",
       "link": "https://www.windpowermonthly.com/article/1977352/capability-%E2%80%93-european-oems-yet-commercialise-black-start-technology",
@@ -534,26 +741,6 @@
       "published": "2026-12-10T10:40:46+00:00",
       "matched_keywords": [
         "renewable"
-      ]
-    },
-    {
-      "title": "EU nimmt Photovoltaik-Wechselrichter ins Visier – Risikoreiche Abhängigkeiten sollen verringert werden",
-      "teaser": "Die Europäische Kommission hat Wechselrichter als eine von zwei Lieferketten benannt, in denen im Rahmen ihres neuen „DiversifyEU“-Pakets schneller gehandelt werden muss. Sie verwies dabei auf die hohe Abhängigkeit von 80 Prozent bei…",
-      "link": "https://www.pv-magazine.de/2026/12/10/eu-nimmt-photovoltaik-wechselrichter-ins-visier-risikoreiche-abhaengigkeiten-sollen-verringert-werden/",
-      "source": "pv-magazine-de",
-      "published": "2026-12-10T10:37:07+00:00",
-      "matched_keywords": [
-        "photovoltaik"
-      ]
-    },
-    {
-      "title": "Terra One, Mirai Power, Greentech und Aukera sichern sich große Anteile an den 12,4-Gigawatt-Netzanschlusszusagen für Batteriespeicher",
-      "teaser": "Damit sind nun die Projektierer für 6,45 Gigawatt der neuen Batteriespeicher im Übertragungsnetz bekannt.",
-      "link": "https://www.pv-magazine.de/2026/12/10/terra-one-mirai-power-greentech-und-aukera-sichern-sich-grosse-anteile-an-den-124-gigawatt-netzanschlusszusagen-fuer-batteriespeicher/",
-      "source": "pv-magazine-de",
-      "published": "2026-12-10T09:31:21+00:00",
-      "matched_keywords": [
-        "speicher"
       ]
     },
     {
@@ -576,27 +763,6 @@
       "matched_keywords": [
         "energy storage",
         "solar"
-      ]
-    },
-    {
-      "title": "Neue Luft-Wasser-Heizungswärmepumpe mit R290 für Innenaufstellung von Stiebel Eltron",
-      "teaser": "Wärmepumpen mit dem Kältemittel R290 müssen höhere Sicherheitsanforderungen erfüllen. Ein neues Sicherheitskonzept ermöglicht es nun, auch die neuen Luft-Wasser-Monoblock-Wärmepumpen mit fünf und sieben Kilowatt Leistung von Stiebel Eltron…",
-      "link": "https://www.pv-magazine.de/2026/12/10/neue-luft-wasser-heizungswaermepumpe-mit-r290-fuer-innenaufstellung-von-stiebel-eltron/",
-      "source": "pv-magazine-de",
-      "published": "2026-12-10T08:00:00+00:00",
-      "matched_keywords": [
-        "forderung",
-        "wärmepumpe"
-      ]
-    },
-    {
-      "title": "Qualitas Energy buys 225MW German wind portfolio from Enertrag",
-      "teaser": "Qualitas Energy has acquired a 225MW portfolio of four German onshore wind projects from renewable energy developer and operator Enertrag.",
-      "link": "https://www.power-technology.com/news/qualitas-energy-buys-225mw-german-wind-fenertrag/",
-      "source": "power-technology",
-      "published": "2026-12-10T07:26:56+00:00",
-      "matched_keywords": [
-        "renewable"
       ]
     },
     {
@@ -641,28 +807,6 @@
       ]
     },
     {
-      "title": "Marktwert Solar steigt im November auf mehr als 22 Cent pro Kilowattstunde",
-      "teaser": "Der Marktwert Solar liegt damit mehr als doppelt so hoch wie in den Vorjahren und ist höher als 2021, als es 18,3 Cent pro Kilowattstunde waren. Erstmals in diesem Jahr gab es in einem Monat keine negativen Börsenstrompreise. Der…",
-      "link": "https://www.pv-magazine.de/2026/12/09/marktwert-solar-steigt-im-november-auf-mehr-als-22-cent-pro-kilowattstunde/",
-      "source": "pv-magazine-de",
-      "published": "2026-12-09T17:01:47+00:00",
-      "matched_keywords": [
-        "solar",
-        "strompreis"
-      ]
-    },
-    {
-      "title": "Suena-Studie: Graustrom-Batteriespeicher mit Photovoltaik erzielen fast gleich hohe Erlöse wie Stand-alone",
-      "teaser": "Der Abstand zwischen einem Batteriespeicher in Co-Location ist gegenüber einer Erhebung aus dem Vorjahr nochmals deutlich geringer geworden und beträgt nur noch knapp vier Prozent. Eine Umgehung der sogenannten Clear-Sky-Vorgabe bringt…",
-      "link": "https://www.pv-magazine.de/2026/12/09/suena-studie-graustrom-batteriespeicher-mit-photovoltaik-erzielen-fast-gleich-hohe-erloese-wie-stand-alone/",
-      "source": "pv-magazine-de",
-      "published": "2026-12-09T16:06:53+00:00",
-      "matched_keywords": [
-        "photovoltaik",
-        "speicher"
-      ]
-    },
-    {
       "title": "California to speed up grid connections for EV-charging hubs and more",
       "teaser": "To get off fossil fuels, California needs to bring a lot more electric equipment online, from big EV-charging hubs to residential heat pumps. A fresh decision from regulators will make it faster and cheaper to do that without overwhelming…",
       "link": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging",
@@ -680,26 +824,6 @@
       "published": "2026-12-09T08:30:00+00:00",
       "matched_keywords": [
         "solar"
-      ]
-    },
-    {
-      "title": "Polenergia and Equinor install Bałtyk 2 offshore substation",
-      "teaser": "Polenergia and Equinor have installed the offshore substation for the Bałtyk 2 wind farm in the Baltic Sea, completing the main structure of the facility.",
-      "link": "https://www.power-technology.com/news/polenergia-equinor-baltyk-2-substation/",
-      "source": "power-technology",
-      "published": "2026-12-09T07:30:45+00:00",
-      "matched_keywords": [
-        "wind farm"
-      ]
-    },
-    {
-      "title": "Hitachi Energy wins $108m grid upgrade contract in Finland",
-      "teaser": "Hitachi Energy has entered into an agreement worth €100m ($108m) with Finnish transmission system operator Fingrid to supply two synchronous condenser systems intended to support stability in the country’s power grid.",
-      "link": "https://www.power-technology.com/news/hitachi-energy-grid-upgrade/",
-      "source": "power-technology",
-      "published": "2026-12-09T07:06:19+00:00",
-      "matched_keywords": [
-        "power grid"
       ]
     },
     {
@@ -1023,16 +1147,6 @@
       ]
     },
     {
-      "title": "Make the EU ETS work for affordable energy",
-      "teaser": "The EU ETS review should protect households from rising heating bills, keep electricity affordable for industry and secure predictable funding for investment in cleaner energy.",
-      "link": "https://www.politico.eu/sponsored-content/make-the-eu-ets-work-for-affordable-energy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "politico-energy-climate",
-      "published": "2026-12-03T04:00:00+00:00",
-      "matched_keywords": [
-        "ets"
-      ]
-    },
-    {
       "title": "How to make the right choices for heating",
       "teaser": "Europe wants more heat pumps. Are we looking at the whole picture?",
       "link": "https://www.politico.eu/sponsored-content/how-to-make-the-right-choices-for-heating/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -1040,6 +1154,16 @@
       "published": "2026-12-03T04:00:00+00:00",
       "matched_keywords": [
         "heat pump"
+      ]
+    },
+    {
+      "title": "Make the EU ETS work for affordable energy",
+      "teaser": "The EU ETS review should protect households from rising heating bills, keep electricity affordable for industry and secure predictable funding for investment in cleaner energy.",
+      "link": "https://www.politico.eu/sponsored-content/make-the-eu-ets-work-for-affordable-energy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "politico-energy-climate",
+      "published": "2026-12-03T04:00:00+00:00",
+      "matched_keywords": [
+        "ets"
       ]
     },
     {
@@ -1384,16 +1508,6 @@
       ]
     },
     {
-      "title": "Europeans are turning to heat pumps ahead of a cold winter. But what do they cost to install?",
-      "teaser": "Almost one in three Europeans say they cannot afford the upfront cost of installing a heat pump.",
-      "link": "https://www.euronews.com/2026/11/25/europeans-are-turning-to-heat-pumps-ahead-of-a-cold-winter-but-what-do-they-cost-to-instal",
-      "source": "euronews-green",
-      "published": "2026-11-25T07:17:04+00:00",
-      "matched_keywords": [
-        "heat pump"
-      ]
-    },
-    {
       "title": "Millionen kleine Waldfragmente",
       "teaser": "Deutschlands Wälder sind stark fragmentiert, zeigt eine satellitengestützte Auswertung. Während Nadelbaumforste besonders anfällig für Klimaschäden bleiben, kühlen Laubwälder ihre Umgebung und gelten häufiger als stabil.",
       "link": "https://www.energiezukunft.eu/umweltschutz/waldoekosystembericht-2026-millionen-kleine-waldfragmente",
@@ -1495,27 +1609,6 @@
         "energiewende",
         "erneuerbare",
         "klima"
-      ]
-    },
-    {
-      "title": "Global climate talks have collapsed. Here’s what just happened.",
-      "teaser": "Two weeks of talks about protecting the planet from global warming ended without a deal.",
-      "link": "https://www.politico.eu/article/global-climate-talks-have-collapsed-here-is-what-just-happened/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "politico-energy-climate",
-      "published": "2026-11-22T17:21:50+00:00",
-      "matched_keywords": [
-        "climate"
-      ]
-    },
-    {
-      "title": "How Trump officials and Big Oil outwitted Brussels to delay an EU climate law",
-      "teaser": "Intense lobbying prompted the EU to delay plans to force fossil fuel companies to report their methane emissions.",
-      "link": "https://www.politico.eu/article/how-big-oil-trump-administration-outwitted-brussels-delay-eu-climate-law/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "politico-energy-climate",
-      "published": "2026-11-22T16:04:32+00:00",
-      "matched_keywords": [
-        "climate law",
-        "emission"
       ]
     },
     {
@@ -2246,27 +2339,6 @@
       ]
     },
     {
-      "title": "Klimaziele nicht erreichbar, aber Trendumkehr möglich",
-      "teaser": "Der jährliche UN-Klimabericht zeigt die Lücke auf zwischen Klimaschutzzielen und ihrem Erreichen. Das 1,5-Grad-Ziel ist inzwischen nicht mehr zu schaffen. Das Szenario ist nun, die Erderwärmung nach einem Höhepunkt wieder zum Sinken zu…",
-      "link": "https://www.energiezukunft.eu/klimakrise/klimaziele-nicht-erreichbar-aber-trendumkehr-moeglich",
-      "source": "energiezukunft",
-      "published": "2026-10-22T05:00:00+00:00",
-      "matched_keywords": [
-        "klima",
-        "klimaschutz"
-      ]
-    },
-    {
-      "title": "Balcony solar bill introduced in Congress for the first time",
-      "teaser": "Balcony solar legislation has finally arrived on Capitol Hill. On Monday, U.S. Rep. Rob Menendez, Democrat of New Jersey, introduced the first federal bill aimed at legalizing solar panels that simply plug into an outlet. The legislation…",
-      "link": "https://www.canarymedia.com/articles/balcony-solar/balcony-solar-bill-introduced-in-congress-for-the-first-time",
-      "source": "canarymedia",
-      "published": "2026-10-22T00:23:00+00:00",
-      "matched_keywords": [
-        "solar"
-      ]
-    },
-    {
       "title": "CLEW Webinar: End to Orbán’s rule? What Hungary’s elections mean for climate and energy policy",
       "teaser": "CLEW Webinar: End to Orbán’s rule? What Hungary’s elections mean for climate and energy policy waiyilam Tue, 24 Mar 2026 - 16:29 8 April 2026 at 16.00-17.30 CEST Berlin Journalists sign-ups are closed&nbsp; Hungarians will head to the…",
       "link": "https://www.cleanenergywire.org/webinar/clew-webinar-end-orbans-rule-what-hungarys-elections-mean-climate-and-energy-policy",
@@ -2307,16 +2379,6 @@
       ]
     },
     {
-      "title": "Wo Europa trotz Erderwärmung kälter werden könnte … : Und warum es sogar Nordspanien treffen kann",
-      "teaser": "Die Atlantikströmung AMOC, zu der auch der Golfstrom gehört, prägt Europas mildes Klima. Schwächt sie sich ab, könnte es kälter werden. Eine neue Studie zeigt, was bis 2100 droht. Forscher warnen vor den Risiken danach.",
-      "link": "https://www.tagesspiegel.de/wissen/wo-europa-trotz-erderwarmung-kalter-werden-konnte-warum-es-sogar-nordspanien-treffen-kann-16383199.html",
-      "source": "tagesspiegel-energie",
-      "published": null,
-      "matched_keywords": [
-        "klima"
-      ]
-    },
-    {
       "title": "Erneuerbare Energien",
       "teaser": "Wie die Erneuerbaren den Energiemarkt revolutionieren",
       "link": "https://www.bdew.de/energie/erneuerbare-energien/",
@@ -2354,6 +2416,68 @@
       "published": null,
       "matched_keywords": [
         "strompreis"
+      ]
+    },
+    {
+      "title": "Vorbilder der Energiewende: 20. dena Energy Award verliehen",
+      "teaser": "Die dena – Deutsche Energie-Agentur hat die Gewinner des dena Energy Award 2026 ausgezeichnet. Vier innovative Projekte zeigen, wie Klimaschutz und Wirtschaftlichkeit Hand in Hand gehen.",
+      "link": "https://www.dena.de/infocenter/vorbilder-der-energiewende-20-dena-energy-award-verliehen/",
+      "source": "dena-newsroom",
+      "published": null,
+      "matched_keywords": [
+        "energiewende",
+        "klimaschutz"
+      ]
+    },
+    {
+      "title": "Energiedatenraum 2032: Eine digitale Infrastruktur als Erfolgsfaktor für die Energiewende",
+      "teaser": "dena-Studie zeigt Leitbild und Transformationspfad für einen akteurs- und branchenübergreifenden Datenaustausch auf. Energiedatenraum als Voraussetzung für Versorgungssicherheit, Wettbewerb und...",
+      "link": "https://www.dena.de/infocenter/energiedatenraum-2032-eine-digitale-infrastruktur-als-erfolgsfaktor-fuer-die-energiewende/",
+      "source": "dena-newsroom",
+      "published": null,
+      "matched_keywords": [
+        "energiewende"
+      ]
+    },
+    {
+      "title": "SET Webinar: Energie und Climate-Tech – Jetzt rechtsicher Gründen",
+      "teaser": "Energie-Start-up gründen? Rechtssicher starten mit dem SET Webinar: digital & kostenlos. Jetzt anmelden!",
+      "link": "https://www.dena.de/infocenter/set-webinar-energie-und-climate-tech-jetzt-rechtsicher-gruenden/",
+      "source": "dena-newsroom",
+      "published": null,
+      "matched_keywords": [
+        "climate"
+      ]
+    },
+    {
+      "title": "Neue Studie entwickelt Kriterien für Smart Grid Readiness",
+      "teaser": "Wie ist die Smart-Grid-Fähigkeit von Industrieparks? Ein Praxisprojekt im Chemiepark Leuna zeigt, wie datengetriebene Energiemanagementsysteme die Energiewende voranbringen.",
+      "link": "https://www.dena.de/infocenter/neue-studie-entwickelt-kriterien-fuer-smart-grid-readiness/",
+      "source": "dena-newsroom",
+      "published": null,
+      "matched_keywords": [
+        "energiewende"
+      ]
+    },
+    {
+      "title": "Markthochlauf und Systemintegration von Großwärmepumpen",
+      "teaser": "Im Projekt werden Daten und Know-how vermittelt, die den Hochlauf von Großwärmepumpen und Wärmespeichern zur Versorgung mit Fern- und Prozesswärme unterstützen.",
+      "link": "https://www.dena.de/projekte/markthochlauf-und-systemintegration-von-grosswaermepumpen/",
+      "source": "dena-newsroom",
+      "published": null,
+      "matched_keywords": [
+        "speicher",
+        "wärmepumpe"
+      ]
+    },
+    {
+      "title": "Renewable-Energy-Solutions-Programm",
+      "teaser": "Mit dem RES-Programm unterstützt die dena deutsche KMU bei der internationalen Vermarktung ihrer innovativen Energielösungen und fördert mit bis zu 100.000 Euro.",
+      "link": "https://www.dena.de/projekte/renewable-energy-solutions-programm/",
+      "source": "dena-newsroom",
+      "published": null,
+      "matched_keywords": [
+        "renewable"
       ]
     },
     {
@@ -2449,24 +2573,86 @@
       ]
     },
     {
-      "title": "Meloni urges EU climate spending rethink, rejects ETS levy",
-      "teaser": "(Montel) Italian prime minister Giorgia Meloni on Thursday called for EU climate spending rules to be revised and rejected allocating ETS revenues to the EU budget, while also announcing a EUR 2.5bn package to cut energy bills.",
-      "link": "https://www.montelnews.com/news/meloni-urges-eu-climate-spending-rethink-rejects-ets-levy/3526610",
+      "title": "EU imports of Russian LNG hit 5-month high ahead of ban",
+      "teaser": "(Montel) EU imports from Russia's Yamal LNG terminal reached a five-month high in November, only weeks ahead of an EU-wide ban, according to the Centre for Research on Energy and Clean Air (Crea).",
+      "link": "https://www.montelnews.com/news/eu-imports-of-russian-lng-hit-5-month-high-ahead-of-ban/3527141",
       "source": "montelnews",
       "published": null,
       "matched_keywords": [
-        "climate",
-        "ets"
+        "lng"
       ]
     },
     {
-      "title": "Inform public of climate risk amid EU political shifts",
-      "teaser": "FOLLOW US X LinkedIn Bluesky Newsletter",
-      "link": "https://www.montelnews.com/news/inform-public-of-climate-risk-amid-eu-political-shifts/3526394",
+      "title": "German batteries seen easing gas dependence",
+      "teaser": "EDF braced for record cuts to nuclear output in 2026. Instead, France’s hottest summer on record reduced the need to dial down its reactors by a third.",
+      "link": "https://www.montelnews.com/news/german-batteries-seen-easing-gas-dependence/3527327",
       "source": "montelnews",
       "published": null,
       "matched_keywords": [
-        "climate"
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Italy plan for negative bids may reshape Picasso",
+      "teaser": "EDF braced for record cuts to nuclear output in 2026. Instead, France’s hottest summer on record reduced the need to dial down its reactors by a third.",
+      "link": "https://www.montelnews.com/news/italy-plan-for-negative-bids-may-reshape-picasso/3527686",
+      "source": "montelnews",
+      "published": null,
+      "matched_keywords": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Belgian LNG terminal to offer Novatek slots after EU ban",
+      "teaser": "EDF braced for record cuts to nuclear output in 2026. Instead, France’s hottest summer on record reduced the need to dial down its reactors by a third.",
+      "link": "https://www.montelnews.com/news/belgian-lng-terminal-to-offer-novatek-slots-after-eu-ban-in-jan/3527516",
+      "source": "montelnews",
+      "published": null,
+      "matched_keywords": [
+        "lng",
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Plans to ease Scottish wind constraints “would lift power prices”",
+      "teaser": "EDF braced for record cuts to nuclear output in 2026. Instead, France’s hottest summer on record reduced the need to dial down its reactors by a third.",
+      "link": "https://www.montelnews.com/news/plans-to-ease-scottish-wind-constraints-would-lift-power-prices/3527677",
+      "source": "montelnews",
+      "published": null,
+      "matched_keywords": [
+        "nuclear",
+        "power price"
+      ]
+    },
+    {
+      "title": "Keeping the lights on: Europe’s energy defence begins now",
+      "teaser": "EDF braced for record cuts to nuclear output in 2026. Instead, France’s hottest summer on record reduced the need to dial down its reactors by a third.",
+      "link": "https://www.montelnews.com/news/keeping-the-lights-on-europes-energy-defence-begins-now/3525563",
+      "source": "montelnews",
+      "published": null,
+      "matched_keywords": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Demand and renewables reshape France’s nuclear pulse",
+      "teaser": "EDF braced for record cuts to nuclear output in 2026. Instead, France’s hottest summer on record reduced the need to dial down its reactors by a third.",
+      "link": "https://www.montelnews.com/news/demand-and-renewables-reshape-frances-nuclear-pulse/3527282",
+      "source": "montelnews",
+      "published": null,
+      "matched_keywords": [
+        "nuclear",
+        "renewable"
+      ]
+    },
+    {
+      "title": "EU plan to almost double ETS reserve limit wins final approval",
+      "teaser": "FOLLOW US X LinkedIn Bluesky Newsletter",
+      "link": "https://www.montelnews.com/news/eu-plan-to-almost-double-ets-reserve-limit-wins-final-approval/3527649",
+      "source": "montelnews",
+      "published": null,
+      "matched_keywords": [
+        "ets"
       ]
     },
     {
@@ -2480,61 +2666,9 @@
       ]
     },
     {
-      "title": "Kpler: French 2026 nuclear modulation 35% below EDF forecast",
-      "teaser": "FOLLOW US X LinkedIn Bluesky Newsletter",
-      "link": "https://www.montelnews.com/news/kpler-french-2026-nuclear-modulation-35-below-edf-forecast/3526590",
-      "source": "montelnews",
-      "published": null,
-      "matched_keywords": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "Delaying EU ETS parliament vote to 2027 is “bad news”",
-      "teaser": "FOLLOW US X LinkedIn Bluesky Newsletter",
-      "link": "https://www.montelnews.com/news/delaying-eu-ets-parliament-vote-to-2027-is-bad-news/3526569",
-      "source": "montelnews",
-      "published": null,
-      "matched_keywords": [
-        "ets"
-      ]
-    },
-    {
-      "title": "Qatari LNG shipping still recovering despite attacks",
-      "teaser": "FOLLOW US X LinkedIn Bluesky Newsletter",
-      "link": "https://www.montelnews.com/news/qatari-lng-shipping-still-recovering-despite-attacks/3525978",
-      "source": "montelnews",
-      "published": null,
-      "matched_keywords": [
-        "lng"
-      ]
-    },
-    {
-      "title": "Denmark quadruples maximum subsidy for 1 GW wind tender",
-      "teaser": "FOLLOW US X LinkedIn Bluesky Newsletter",
-      "link": "https://www.montelnews.com/news/denmark-quadruples-maximum-subsidy-for-1-gw-wind-tender/3526139",
-      "source": "montelnews",
-      "published": null,
-      "matched_keywords": [
-        "subsid"
-      ]
-    },
-    {
-      "title": "EU's top court rules wind farms must be compensated for forced curtailment",
+      "title": "CIP among bidders as South Korea’s offshore wind auction draws 'record response'",
       "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/legal/eus-top-court-rules-wind-farms-must-be-compensated-for-forced-curtailment/2-1-2087365",
-      "source": "rechargenews",
-      "published": null,
-      "matched_keywords": [
-        "renewable",
-        "solar",
-        "wind farm"
-      ]
-    },
-    {
-      "title": "Germany to postpone tender amid delay in offshore wind reform",
-      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/auctions/germany-to-postpone-tender-amid-delay-in-offshore-wind-reform/2-1-2087390",
+      "link": "https://www.rechargenews.com/technology/cip-among-bidders-as-south-korea-s-offshore-wind-auction-draws-record-response/2-1-2088008",
       "source": "rechargenews",
       "published": null,
       "matched_keywords": [
@@ -2543,9 +2677,9 @@
       ]
     },
     {
-      "title": "EDF and RWE could be winners from new French offshore wind support measure",
+      "title": "Key EU offshore wind market rebounds from auction flop",
       "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/policy/edf-and-rwe-could-be-winners-from-new-french-offshore-wind-support-measure/2-1-2085344",
+      "link": "https://www.rechargenews.com/offshore-wind/key-eu-offshore-wind-market-rebounds-from-auction-flop/2-1-2088006",
       "source": "rechargenews",
       "published": null,
       "matched_keywords": [
@@ -2565,9 +2699,9 @@
       ]
     },
     {
-      "title": "Vestas sees 2GW move closer after record wind tender",
+      "title": "Top European monopile supplier must not serve as 'canary in the mine'",
       "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/finance/vestas-sees-2gw-move-closer-after-record-wind-tender/2-1-2087142",
+      "link": "https://www.rechargenews.com/opinion/top-european-monopile-supplier-must-not-serve-as-canary-in-the-mine/2-1-2087411",
       "source": "rechargenews",
       "published": null,
       "matched_keywords": [
@@ -2576,9 +2710,21 @@
       ]
     },
     {
-      "title": "German parliament hands wind industry win over energy minister in grid reform battle",
+      "title": "Apple signs first offshore wind power deal with German project",
       "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/policy/german-parliament-hands-wind-industry-win-over-energy-minister-in-grid-reform-battle/2-1-2087120",
+      "link": "https://www.rechargenews.com/corporate-power/apple-signs-first-offshore-wind-power-deal-with-german-project/2-1-2087622",
+      "source": "rechargenews",
+      "published": null,
+      "matched_keywords": [
+        "renewable",
+        "solar",
+        "wind power"
+      ]
+    },
+    {
+      "title": "NVIDIA expert: three ways 'AI factories' can ease grid bottlenecks",
+      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
+      "link": "https://www.rechargenews.com/analysis/nvidia-expert-three-ways-ai-factories-can-ease-grid-bottlenecks/2-1-2084527",
       "source": "rechargenews",
       "published": null,
       "matched_keywords": [
@@ -2587,9 +2733,21 @@
       ]
     },
     {
-      "title": "Enercon weighs factory spending after far-right AfD takes power in German state",
+      "title": "EU's top court rules wind farms must be compensated for forced curtailment",
       "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/policy/enercon-weighs-factory-spending-after-far-right-afd-takes-power-in-german-state/2-1-2086996",
+      "link": "https://www.rechargenews.com/legal/eus-top-court-rules-wind-farms-must-be-compensated-for-forced-curtailment/2-1-2087365",
+      "source": "rechargenews",
+      "published": null,
+      "matched_keywords": [
+        "renewable",
+        "solar",
+        "wind farm"
+      ]
+    },
+    {
+      "title": "Germany to postpone tender amid delay in offshore wind reform",
+      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
+      "link": "https://www.rechargenews.com/auctions/germany-to-postpone-tender-amid-delay-in-offshore-wind-reform/2-1-2087390",
       "source": "rechargenews",
       "published": null,
       "matched_keywords": [
@@ -2643,18 +2801,6 @@
       ]
     },
     {
-      "title": "Green-leaning party could tilt Sweden's new government more towards wind power",
-      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/analysis/green-leaning-party-could-tilt-swedens-new-government-more-towards-wind-power/2-1-2082890",
-      "source": "rechargenews",
-      "published": null,
-      "matched_keywords": [
-        "renewable",
-        "solar",
-        "wind power"
-      ]
-    },
-    {
       "title": "Analyst questions 'severe' market reaction as Vestas suffers worst one-day rout in nine years",
       "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
       "link": "https://www.rechargenews.com/finance/analyst-questions-severe-market-reaction-as-vestas-suffers-worst-one-day-rout-in-nine-years/2-1-2085557",
@@ -2666,21 +2812,20 @@
       ]
     },
     {
-      "title": "Death at wind farm after crane falls off mountain ridge",
+      "title": "EDF and RWE could be winners from new French offshore wind support measure",
       "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/accidents-and-casualties/death-at-wind-farm-after-crane-falls-off-mountain-ridge/2-1-2086777",
+      "link": "https://www.rechargenews.com/policy/edf-and-rwe-could-be-winners-from-new-french-offshore-wind-support-measure/2-1-2085344",
       "source": "rechargenews",
       "published": null,
       "matched_keywords": [
         "renewable",
-        "solar",
-        "wind farm"
+        "solar"
       ]
     },
     {
-      "title": "This US permitting reform has the teeth to protect offshore wind",
+      "title": "Vestas sees 2GW move closer after record wind tender",
       "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/opinion/how-this-us-permitting-reform-has-the-teeth-to-protect-offshore-wind/2-1-2085053",
+      "link": "https://www.rechargenews.com/finance/vestas-sees-2gw-move-closer-after-record-wind-tender/2-1-2087142",
       "source": "rechargenews",
       "published": null,
       "matched_keywords": [
