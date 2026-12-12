@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:19:10+00:00",
+  "generated_at": "2026-12-12T19:07:50+00:00",
   "keyword_filter": [
     "energiewende",
     "atomkraft",
@@ -170,12 +170,12 @@
     {
       "name": "dena-newsroom",
       "url": "https://www.dena.de/newsroom",
-      "status": "ok",
-      "method": "html",
+      "status": "error",
+      "method": null,
       "feed_url": null,
-      "error": null,
-      "items_found": 15,
-      "items_matched": 6
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "items_found": 0,
+      "items_matched": 0
     },
     {
       "name": "agora-energiewende-news",
@@ -190,11 +190,11 @@
     {
       "name": "energynews-pro",
       "url": "https://www.energynews.pro",
-      "status": "error",
-      "method": null,
-      "feed_url": null,
-      "error": "403 Client Error: Forbidden for url: https://www.energynews.pro/",
-      "items_found": 0,
+      "status": "ok",
+      "method": "feed",
+      "feed_url": "https://www.energynews.pro/feed/",
+      "error": null,
+      "items_found": 30,
       "items_matched": 0
     },
     {
@@ -255,7 +255,7 @@
       "feed_url": "https://www.euronews.com/rss?level=vertical&name=earth",
       "error": null,
       "items_found": 50,
-      "items_matched": 14
+      "items_matched": 15
     },
     {
       "name": "politico-energy-climate",
@@ -368,8 +368,28 @@
       "items_matched": 0
     }
   ],
-  "count": 236,
+  "count": 231,
   "articles": [
+    {
+      "title": "UK Atomic Energy Authority hit by cyber incident",
+      "teaser": "The organisation spearheading British nuclear fusion efforts is the latest victim of a suspected attack",
+      "link": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc?syn-25a6b1a6=1",
+      "source": "ft-energy",
+      "published": "2026-12-12T12:35:23+00:00",
+      "matched_keywords": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Steve Jobs’ widow is putting billions towards climate action. How far will the money go?",
+      "teaser": "At the same time as Western European billionaires have grown their wealth to about €3.3 trillion, the EU faces a €344 billion annual climate funding gap.",
+      "link": "https://www.euronews.com/2026/12/12/steve-jobs-widow-is-putting-billions-towards-climate-action-how-far-will-the-money-go",
+      "source": "euronews-green",
+      "published": "2026-12-12T06:02:03+00:00",
+      "matched_keywords": [
+        "climate"
+      ]
+    },
     {
       "title": "Residential solar is down in the US, but a rebound could be coming",
       "teaser": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. It’s been a tough year for residential solar in the U.S. The industry has faced challenge after challenge since the end of 2025,…",
@@ -1019,16 +1039,6 @@
       "published": "2026-12-06T06:02:38+00:00",
       "matched_keywords": [
         "renewable"
-      ]
-    },
-    {
-      "title": "Singapore on the hunt for energy security deals",
-      "teaser": "City-state that relies on imported fuel seeks to secure supply chains amid Middle East war",
-      "link": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
-      "source": "ft-energy",
-      "published": "2026-12-06T03:55:19+00:00",
-      "matched_keywords": [
-        "energy security"
       ]
     },
     {
@@ -2416,68 +2426,6 @@
       "published": null,
       "matched_keywords": [
         "strompreis"
-      ]
-    },
-    {
-      "title": "Vorbilder der Energiewende: 20. dena Energy Award verliehen",
-      "teaser": "Die dena – Deutsche Energie-Agentur hat die Gewinner des dena Energy Award 2026 ausgezeichnet. Vier innovative Projekte zeigen, wie Klimaschutz und Wirtschaftlichkeit Hand in Hand gehen.",
-      "link": "https://www.dena.de/infocenter/vorbilder-der-energiewende-20-dena-energy-award-verliehen/",
-      "source": "dena-newsroom",
-      "published": null,
-      "matched_keywords": [
-        "energiewende",
-        "klimaschutz"
-      ]
-    },
-    {
-      "title": "Energiedatenraum 2032: Eine digitale Infrastruktur als Erfolgsfaktor für die Energiewende",
-      "teaser": "dena-Studie zeigt Leitbild und Transformationspfad für einen akteurs- und branchenübergreifenden Datenaustausch auf. Energiedatenraum als Voraussetzung für Versorgungssicherheit, Wettbewerb und...",
-      "link": "https://www.dena.de/infocenter/energiedatenraum-2032-eine-digitale-infrastruktur-als-erfolgsfaktor-fuer-die-energiewende/",
-      "source": "dena-newsroom",
-      "published": null,
-      "matched_keywords": [
-        "energiewende"
-      ]
-    },
-    {
-      "title": "SET Webinar: Energie und Climate-Tech – Jetzt rechtsicher Gründen",
-      "teaser": "Energie-Start-up gründen? Rechtssicher starten mit dem SET Webinar: digital & kostenlos. Jetzt anmelden!",
-      "link": "https://www.dena.de/infocenter/set-webinar-energie-und-climate-tech-jetzt-rechtsicher-gruenden/",
-      "source": "dena-newsroom",
-      "published": null,
-      "matched_keywords": [
-        "climate"
-      ]
-    },
-    {
-      "title": "Neue Studie entwickelt Kriterien für Smart Grid Readiness",
-      "teaser": "Wie ist die Smart-Grid-Fähigkeit von Industrieparks? Ein Praxisprojekt im Chemiepark Leuna zeigt, wie datengetriebene Energiemanagementsysteme die Energiewende voranbringen.",
-      "link": "https://www.dena.de/infocenter/neue-studie-entwickelt-kriterien-fuer-smart-grid-readiness/",
-      "source": "dena-newsroom",
-      "published": null,
-      "matched_keywords": [
-        "energiewende"
-      ]
-    },
-    {
-      "title": "Markthochlauf und Systemintegration von Großwärmepumpen",
-      "teaser": "Im Projekt werden Daten und Know-how vermittelt, die den Hochlauf von Großwärmepumpen und Wärmespeichern zur Versorgung mit Fern- und Prozesswärme unterstützen.",
-      "link": "https://www.dena.de/projekte/markthochlauf-und-systemintegration-von-grosswaermepumpen/",
-      "source": "dena-newsroom",
-      "published": null,
-      "matched_keywords": [
-        "speicher",
-        "wärmepumpe"
-      ]
-    },
-    {
-      "title": "Renewable-Energy-Solutions-Programm",
-      "teaser": "Mit dem RES-Programm unterstützt die dena deutsche KMU bei der internationalen Vermarktung ihrer innovativen Energielösungen und fördert mit bis zu 100.000 Euro.",
-      "link": "https://www.dena.de/projekte/renewable-energy-solutions-programm/",
-      "source": "dena-newsroom",
-      "published": null,
-      "matched_keywords": [
-        "renewable"
       ]
     },
     {
