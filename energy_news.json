@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:41:36+00:00",
+  "generated_at": "2026-12-14T08:24:23+00:00",
   "keyword_filter": [
     "energiewende",
     "atomkraft",
@@ -95,7 +95,7 @@
       "feed_url": null,
       "error": null,
       "items_found": 15,
-      "items_matched": 0
+      "items_matched": 2
     },
     {
       "name": "euractiv-energie",
@@ -170,12 +170,12 @@
     {
       "name": "dena-newsroom",
       "url": "https://www.dena.de/newsroom",
-      "status": "error",
-      "method": null,
+      "status": "ok",
+      "method": "html",
       "feed_url": null,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "items_found": 0,
-      "items_matched": 0
+      "error": null,
+      "items_found": 15,
+      "items_matched": 5
     },
     {
       "name": "agora-energiewende-news",
@@ -195,7 +195,7 @@
       "feed_url": "https://www.energynews.pro/feed/",
       "error": null,
       "items_found": 30,
-      "items_matched": 0
+      "items_matched": 1
     },
     {
       "name": "montelnews",
@@ -265,7 +265,7 @@
       "feed_url": "https://www.politico.eu/section/energy/feed/",
       "error": null,
       "items_found": 31,
-      "items_matched": 13
+      "items_matched": 14
     },
     {
       "name": "ft-energy",
@@ -275,7 +275,7 @@
       "feed_url": "https://www.ft.com/energy?format=rss",
       "error": null,
       "items_found": 25,
-      "items_matched": 7
+      "items_matched": 6
     },
     {
       "name": "reuters-energy",
@@ -368,8 +368,39 @@
       "items_matched": 0
     }
   ],
-  "count": 231,
+  "count": 239,
   "articles": [
+    {
+      "title": "EEG 2027: Wie die Direktvermarktung von Photovoltaik-Anlagen mit weniger als 20 Kilowatt funktioniert",
+      "teaser": "Für kleine Photovoltaik-Dachanlagen sieht das EEG 2027 einen zeitlich befristeten Anreiz zur Direktvermarktung vor. Der anzulegende Wert sinkt allerdings in den Folgejahren auch für bereits in Betrieb genommene Anlagen. Wer sich bis Ende…",
+      "link": "https://www.pv-magazine.de/2026/12/14/eeg-2027-wie-die-direktvermarktung-von-photovoltaik-anlagen-mit-weniger-als-20-kilowatt-funktioniert/",
+      "source": "pv-magazine-de",
+      "published": "2026-12-14T08:10:00+00:00",
+      "matched_keywords": [
+        "eeg",
+        "photovoltaik"
+      ]
+    },
+    {
+      "title": "ExxonMobil vise une décision d'investissement sur Rovuma LNG et Papua LNG",
+      "teaser": null,
+      "link": "https://energynews.pro/exxonmobil-vise-une-decision-dinvestissement-sur-rovuma-lng-et-papua-lng",
+      "source": "energynews-pro",
+      "published": "2026-12-14T01:32:11+00:00",
+      "matched_keywords": [
+        "lng"
+      ]
+    },
+    {
+      "title": "Meloni torpedoes deal on EU carbon market as right’s anti-green push gains momentum",
+      "teaser": "Right-wing governments want a much weaker Emissions Trading System. Friday showed they're closer than ever to achieving that goal.",
+      "link": "https://www.politico.eu/article/italy-giorgia-meloni-torpedoes-deal-on-eu-carbon-market-as-rights-anti-green-push-gains-momentum/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "politico-energy-climate",
+      "published": "2026-12-13T17:36:09+00:00",
+      "matched_keywords": [
+        "emissions trading"
+      ]
+    },
     {
       "title": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’",
       "teaser": "Investments in Mozambique and Papua New Guinea to come as industry diversifies production away from Middle East",
@@ -721,17 +752,6 @@
       ]
     },
     {
-      "title": "EEG-Novelle: Wie wirtschaftlich sind zweiseitige Differenzverträge?",
-      "teaser": "Zweiseitige Differenzverträge werden die neue Förderlogik für große Anlagen im EEG 2027 sein. Dabei werden Anlagen bei niedrigen Börsenstrompreisen gefördert, während sie bei hohen Strompreisen abgeschöpft werden. Zwar bietet die Methode…",
-      "link": "https://www.pv-magazine.de/2026/12/10/eeg-novelle-wie-wirtschaftlich-sind-zweiseitige-differenzvertrage/",
-      "source": "pv-magazine-de",
-      "published": "2026-12-10T14:39:37+00:00",
-      "matched_keywords": [
-        "eeg",
-        "strompreis"
-      ]
-    },
-    {
       "title": "Masdar signs PPA for 400MW floating solar plant in Malaysia",
       "teaser": "Renewable energy developer Masdar has signed a power purchase agreement (PPA) with Syarikat SESCO, the operations arm of Sarawak Energy, to build a 400MW floating solar photovoltaic (PV) plant in Sarawak, Malaysia.",
       "link": "https://www.power-technology.com/news/masdar-ppa-400mw-floating-solar-plant-sarawak/",
@@ -906,16 +926,6 @@
       "published": "2026-12-08T08:30:00+00:00",
       "matched_keywords": [
         "solar"
-      ]
-    },
-    {
-      "title": "Legal advisers navigate political dangers facing renewable power projects",
-      "teaser": "Developers seek counsel to reduce risk to threatened energy schemes",
-      "link": "https://www.ft.com/content/e421e256-2c53-43e0-b75c-8aed9d5d3622?syn-25a6b1a6=1",
-      "source": "ft-energy",
-      "published": "2026-12-08T05:00:08+00:00",
-      "matched_keywords": [
-        "renewable"
       ]
     },
     {
@@ -1157,16 +1167,6 @@
       ]
     },
     {
-      "title": "Make the EU ETS work for affordable energy",
-      "teaser": "The EU ETS review should protect households from rising heating bills, keep electricity affordable for industry and secure predictable funding for investment in cleaner energy.",
-      "link": "https://www.politico.eu/sponsored-content/make-the-eu-ets-work-for-affordable-energy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "politico-energy-climate",
-      "published": "2026-12-03T04:00:00+00:00",
-      "matched_keywords": [
-        "ets"
-      ]
-    },
-    {
       "title": "How to make the right choices for heating",
       "teaser": "Europe wants more heat pumps. Are we looking at the whole picture?",
       "link": "https://www.politico.eu/sponsored-content/how-to-make-the-right-choices-for-heating/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -1174,6 +1174,16 @@
       "published": "2026-12-03T04:00:00+00:00",
       "matched_keywords": [
         "heat pump"
+      ]
+    },
+    {
+      "title": "Make the EU ETS work for affordable energy",
+      "teaser": "The EU ETS review should protect households from rising heating bills, keep electricity affordable for industry and secure predictable funding for investment in cleaner energy.",
+      "link": "https://www.politico.eu/sponsored-content/make-the-eu-ets-work-for-affordable-energy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "politico-energy-climate",
+      "published": "2026-12-03T04:00:00+00:00",
+      "matched_keywords": [
+        "ets"
       ]
     },
     {
@@ -2389,6 +2399,26 @@
       ]
     },
     {
+      "title": "Kein Geld mehr fürs Schulweg-Programm : Senat stoppt Förderung wegen „fehlender Innovation”",
+      "teaser": "Unter Regie des BUND wurden Kinder für den Straßenverkehr fit gemacht und viele Schulen zur Verkehrssicherheit beraten. Jetzt ist Schluss – und der Umweltverband fühlt sich vom Senat verraten. Der Checkpoint am Morgen.",
+      "link": "https://www.tagesspiegel.de/checkpoint/kein-geld-mehr-furs-schulweg-programm-senat-stoppt-forderung-wegen-fehlender-innovation-16403593.html",
+      "source": "tagesspiegel-energie",
+      "published": null,
+      "matched_keywords": [
+        "förderung"
+      ]
+    },
+    {
+      "title": "Nach Forderung von AfD-Verbotsverfahren : Rechtsaußen-Fraktion geht gegen Potsdams Rathauschefin vor",
+      "teaser": "Mehrfach hat Potsdams Oberbürgermeisterin Noosha Aubel ihre Sympathie für ein Verbotsverfahren bekundet. Die AfD-Fraktion beantragt deswegen ein Disziplinarverfahren.",
+      "link": "https://www.tagesspiegel.de/potsdam/landeshauptstadt/nach-forderung-von-afd-verbotsverfahren-rechtsaussen-fraktion-geht-gegen-potsdams-rathauschefin-vor-16394377.html",
+      "source": "tagesspiegel-energie",
+      "published": null,
+      "matched_keywords": [
+        "forderung"
+      ]
+    },
+    {
       "title": "Erneuerbare Energien",
       "teaser": "Wie die Erneuerbaren den Energiemarkt revolutionieren",
       "link": "https://www.bdew.de/energie/erneuerbare-energien/",
@@ -2426,6 +2456,58 @@
       "published": null,
       "matched_keywords": [
         "strompreis"
+      ]
+    },
+    {
+      "title": "Vorbilder der Energiewende: 20. dena Energy Award verliehen",
+      "teaser": "Die dena – Deutsche Energie-Agentur hat die Gewinner des dena Energy Award 2026 ausgezeichnet. Vier innovative Projekte zeigen, wie Klimaschutz und Wirtschaftlichkeit Hand in Hand gehen.",
+      "link": "https://www.dena.de/infocenter/vorbilder-der-energiewende-20-dena-energy-award-verliehen/",
+      "source": "dena-newsroom",
+      "published": null,
+      "matched_keywords": [
+        "energiewende",
+        "klimaschutz"
+      ]
+    },
+    {
+      "title": "Energiedatenraum 2032: Eine digitale Infrastruktur als Erfolgsfaktor für die Energiewende",
+      "teaser": "dena-Studie zeigt Leitbild und Transformationspfad für einen akteurs- und branchenübergreifenden Datenaustausch auf. Energiedatenraum als Voraussetzung für Versorgungssicherheit, Wettbewerb und...",
+      "link": "https://www.dena.de/infocenter/energiedatenraum-2032-eine-digitale-infrastruktur-als-erfolgsfaktor-fuer-die-energiewende/",
+      "source": "dena-newsroom",
+      "published": null,
+      "matched_keywords": [
+        "energiewende"
+      ]
+    },
+    {
+      "title": "Neue Studie entwickelt Kriterien für Smart Grid Readiness",
+      "teaser": "Wie ist die Smart-Grid-Fähigkeit von Industrieparks? Ein Praxisprojekt im Chemiepark Leuna zeigt, wie datengetriebene Energiemanagementsysteme die Energiewende voranbringen.",
+      "link": "https://www.dena.de/infocenter/neue-studie-entwickelt-kriterien-fuer-smart-grid-readiness/",
+      "source": "dena-newsroom",
+      "published": null,
+      "matched_keywords": [
+        "energiewende"
+      ]
+    },
+    {
+      "title": "Markthochlauf und Systemintegration von Großwärmepumpen",
+      "teaser": "Im Projekt werden Daten und Know-how vermittelt, die den Hochlauf von Großwärmepumpen und Wärmespeichern zur Versorgung mit Fern- und Prozesswärme unterstützen.",
+      "link": "https://www.dena.de/projekte/markthochlauf-und-systemintegration-von-grosswaermepumpen/",
+      "source": "dena-newsroom",
+      "published": null,
+      "matched_keywords": [
+        "speicher",
+        "wärmepumpe"
+      ]
+    },
+    {
+      "title": "Renewable-Energy-Solutions-Programm",
+      "teaser": "Mit dem RES-Programm unterstützt die dena deutsche KMU bei der internationalen Vermarktung ihrer innovativen Energielösungen und fördert mit bis zu 100.000 Euro.",
+      "link": "https://www.dena.de/projekte/renewable-energy-solutions-programm/",
+      "source": "dena-newsroom",
+      "published": null,
+      "matched_keywords": [
+        "renewable"
       ]
     },
     {
@@ -2614,9 +2696,9 @@
       ]
     },
     {
-      "title": "CIP among bidders as South Korea’s offshore wind auction draws 'record response'",
+      "title": "NextEra tops first Recharge Index of the wind industry’s biggest players",
       "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/technology/cip-among-bidders-as-south-korea-s-offshore-wind-auction-draws-record-response/2-1-2088008",
+      "link": "https://www.rechargenews.com/analysis/nextera-tops-first-recharge-index-of-the-wind-industry-s-biggest-players/2-1-2087959",
       "source": "rechargenews",
       "published": null,
       "matched_keywords": [
@@ -2625,9 +2707,20 @@
       ]
     },
     {
-      "title": "Key EU offshore wind market rebounds from auction flop",
+      "title": "Orsted tipped for success in Taiwan offshore wind auction",
       "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/offshore-wind/key-eu-offshore-wind-market-rebounds-from-auction-flop/2-1-2088006",
+      "link": "https://www.rechargenews.com/auctions/orsted-tipped-for-success-in-taiwan-offshore-wind-auction/2-1-2088249",
+      "source": "rechargenews",
+      "published": null,
+      "matched_keywords": [
+        "renewable",
+        "solar"
+      ]
+    },
+    {
+      "title": "CIP among bidders as South Korea’s offshore wind auction draws 'record response'",
+      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
+      "link": "https://www.rechargenews.com/technology/cip-among-bidders-as-south-korea-s-offshore-wind-auction-draws-record-response/2-1-2088008",
       "source": "rechargenews",
       "published": null,
       "matched_keywords": [
@@ -2647,9 +2740,31 @@
       ]
     },
     {
+      "title": "Key EU offshore wind market rebounds from auction flop",
+      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
+      "link": "https://www.rechargenews.com/offshore-wind/key-eu-offshore-wind-market-rebounds-from-auction-flop/2-1-2088006",
+      "source": "rechargenews",
+      "published": null,
+      "matched_keywords": [
+        "renewable",
+        "solar"
+      ]
+    },
+    {
       "title": "Top European monopile supplier must not serve as 'canary in the mine'",
       "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
       "link": "https://www.rechargenews.com/opinion/top-european-monopile-supplier-must-not-serve-as-canary-in-the-mine/2-1-2087411",
+      "source": "rechargenews",
+      "published": null,
+      "matched_keywords": [
+        "renewable",
+        "solar"
+      ]
+    },
+    {
+      "title": "NVIDIA expert: three ways 'AI factories' can ease grid bottlenecks",
+      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
+      "link": "https://www.rechargenews.com/analysis/nvidia-expert-three-ways-ai-factories-can-ease-grid-bottlenecks/2-1-2084527",
       "source": "rechargenews",
       "published": null,
       "matched_keywords": [
@@ -2670,17 +2785,6 @@
       ]
     },
     {
-      "title": "NVIDIA expert: three ways 'AI factories' can ease grid bottlenecks",
-      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/analysis/nvidia-expert-three-ways-ai-factories-can-ease-grid-bottlenecks/2-1-2084527",
-      "source": "rechargenews",
-      "published": null,
-      "matched_keywords": [
-        "renewable",
-        "solar"
-      ]
-    },
-    {
       "title": "EU's top court rules wind farms must be compensated for forced curtailment",
       "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
       "link": "https://www.rechargenews.com/legal/eus-top-court-rules-wind-farms-must-be-compensated-for-forced-curtailment/2-1-2087365",
@@ -2690,17 +2794,6 @@
         "renewable",
         "solar",
         "wind farm"
-      ]
-    },
-    {
-      "title": "Germany to postpone tender amid delay in offshore wind reform",
-      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/auctions/germany-to-postpone-tender-amid-delay-in-offshore-wind-reform/2-1-2087390",
-      "source": "rechargenews",
-      "published": null,
-      "matched_keywords": [
-        "renewable",
-        "solar"
       ]
     },
     {
@@ -2760,20 +2853,9 @@
       ]
     },
     {
-      "title": "EDF and RWE could be winners from new French offshore wind support measure",
+      "title": "Germany to postpone tender amid delay in offshore wind reform",
       "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/policy/edf-and-rwe-could-be-winners-from-new-french-offshore-wind-support-measure/2-1-2085344",
-      "source": "rechargenews",
-      "published": null,
-      "matched_keywords": [
-        "renewable",
-        "solar"
-      ]
-    },
-    {
-      "title": "Vestas sees 2GW move closer after record wind tender",
-      "teaser": "Recharge is the world’s leading business intelligence source for the renewable energy industries. We provide award-winning international coverage of breaking news, in-depth features and analysis across the wind and solar sectors. Learn…",
-      "link": "https://www.rechargenews.com/finance/vestas-sees-2gw-move-closer-after-record-wind-tender/2-1-2087142",
+      "link": "https://www.rechargenews.com/auctions/germany-to-postpone-tender-amid-delay-in-offshore-wind-reform/2-1-2087390",
       "source": "rechargenews",
       "published": null,
       "matched_keywords": [
