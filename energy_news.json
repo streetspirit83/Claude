@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:08:51+00:00",
+  "generated_at": "2026-12-17T22:37:32+00:00",
   "keyword_filter": [
     "energiewende",
     "atomkraft",
@@ -95,7 +95,7 @@
       "feed_url": null,
       "error": null,
       "items_found": 15,
-      "items_matched": 0
+      "items_matched": 1
     },
     {
       "name": "euractiv-energie",
@@ -190,12 +190,12 @@
     {
       "name": "energynews-pro",
       "url": "https://www.energynews.pro",
-      "status": "error",
-      "method": null,
-      "feed_url": null,
-      "error": "HTTPSConnectionPool(host='energynews.pro', port=443): Read timed out. (read timeout=10)",
-      "items_found": 0,
-      "items_matched": 0
+      "status": "ok",
+      "method": "feed",
+      "feed_url": "https://www.energynews.pro/feed/",
+      "error": null,
+      "items_found": 30,
+      "items_matched": 1
     },
     {
       "name": "montelnews",
@@ -245,7 +245,7 @@
       "feed_url": "https://www.energymonitor.ai/feed/",
       "error": null,
       "items_found": 10,
-      "items_matched": 7
+      "items_matched": 8
     },
     {
       "name": "euronews-green",
@@ -368,8 +368,18 @@
       "items_matched": 0
     }
   ],
-  "count": 228,
+  "count": 231,
   "articles": [
+    {
+      "title": "The long, slow boil of California’s rooftop solar market",
+      "teaser": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack. Welcome back to California Wire! I’m sure you’re familiar with the metaphor of the boiling…",
+      "link": "https://www.canarymedia.com/articles/solar/long-slow-boil-california-solar",
+      "source": "canarymedia",
+      "published": "2026-12-17T16:00:00+00:00",
+      "matched_keywords": [
+        "solar"
+      ]
+    },
     {
       "title": "Mit dem E-Auto durch die Krise",
       "teaser": "Die Deutschen sollen resilienter werden, immer genügend Wasser und Lebensmittel bevorraten und sich mit Kurbelradios ausstatten. Zeitweilige Autarkie durch Photovoltaikanlage und Speicher ist ebenfalls vorteilhaft. Mit einem…",
@@ -379,6 +389,26 @@
       "matched_keywords": [
         "photovoltaik",
         "speicher"
+      ]
+    },
+    {
+      "title": "La Chine pourrait réduire son CO2 fossile en 2026, selon le GCP",
+      "teaser": null,
+      "link": "https://energynews.pro/la-chine-pourrait-reduire-son-co2-fossile-en-2026-selon-le-gcp",
+      "source": "energynews-pro",
+      "published": "2026-12-17T15:31:49+00:00",
+      "matched_keywords": [
+        "co2"
+      ]
+    },
+    {
+      "title": "Can the energy sector conquer its methane emissions nemesis?",
+      "teaser": "Finding hidden valve leaks sooner could help energy operators cut methane emissions, retain valuable gas, and better target maintenance.",
+      "link": "https://www.energymonitor.ai/sponsored/can-the-energy-sector-conquer-its-methane-emissions-nemesis/",
+      "source": "energymonitor",
+      "published": "2026-12-17T15:25:43+00:00",
+      "matched_keywords": [
+        "emission"
       ]
     },
     {
@@ -1286,16 +1316,6 @@
       ]
     },
     {
-      "title": "How to make the right choices for heating",
-      "teaser": "Europe wants more heat pumps. Are we looking at the whole picture?",
-      "link": "https://www.politico.eu/sponsored-content/how-to-make-the-right-choices-for-heating/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "politico-energy-climate",
-      "published": "2026-12-03T04:00:00+00:00",
-      "matched_keywords": [
-        "heat pump"
-      ]
-    },
-    {
       "title": "Make the EU ETS work for affordable energy",
       "teaser": "The EU ETS review should protect households from rising heating bills, keep electricity affordable for industry and secure predictable funding for investment in cleaner energy.",
       "link": "https://www.politico.eu/sponsored-content/make-the-eu-ets-work-for-affordable-energy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -1303,6 +1323,16 @@
       "published": "2026-12-03T04:00:00+00:00",
       "matched_keywords": [
         "ets"
+      ]
+    },
+    {
+      "title": "How to make the right choices for heating",
+      "teaser": "Europe wants more heat pumps. Are we looking at the whole picture?",
+      "link": "https://www.politico.eu/sponsored-content/how-to-make-the-right-choices-for-heating/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "politico-energy-climate",
+      "published": "2026-12-03T04:00:00+00:00",
+      "matched_keywords": [
+        "heat pump"
       ]
     },
     {
@@ -2322,16 +2352,6 @@
       ]
     },
     {
-      "title": "How much are Trump’s pro-coal policies costing us?",
-      "teaser": "The Trump administration loves coal plants. The rest of us are paying the price in higher electricity bills, poorer health, and worsening climate change. That’s the takeaway of an analysis out today from the Environmental Defense Fund. It…",
-      "link": "https://www.canarymedia.com/articles/fossil-fuels/trump-pro-coal-policies-costing-us",
-      "source": "canarymedia",
-      "published": "2026-10-28T09:00:00+00:00",
-      "matched_keywords": [
-        "climate"
-      ]
-    },
-    {
       "title": "CLEW Webinar: End to Orbán’s rule? What Hungary’s elections mean for climate and energy policy",
       "teaser": "CLEW Webinar: End to Orbán’s rule? What Hungary’s elections mean for climate and energy policy waiyilam Tue, 24 Mar 2026 - 16:29 8 April 2026 at 16.00-17.30 CEST Berlin Journalists sign-ups are closed&nbsp; Hungarians will head to the…",
       "link": "https://www.cleanenergywire.org/webinar/clew-webinar-end-orbans-rule-what-hungarys-elections-mean-climate-and-energy-policy",
@@ -2369,6 +2389,16 @@
       "published": "2026-01-20T14:53:09+00:00",
       "matched_keywords": [
         "climate"
+      ]
+    },
+    {
+      "title": "Burnhams Zehn-Jahres-Plan für Großbritannien : Erst das House of Lords, dann das ganze Land",
+      "teaser": "Andy Burnham will das Königreich grundlegend umbauen und wieder „hoffnungsvoll“ machen. Doch die Herausforderungen für den Premier sind gewaltig.",
+      "link": "https://www.tagesspiegel.de/internationales/burnhams-zehn-jahres-plan-fur-grossbritannien-erst-das-house-of-lords-dann-das-ganze-land-16420397.html",
+      "source": "tagesspiegel-energie",
+      "published": null,
+      "matched_keywords": [
+        "forderung"
       ]
     },
     {
