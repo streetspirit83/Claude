@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:45:43+00:00",
+  "generated_at": "2026-12-19T15:16:34+00:00",
   "keyword_filter": [
     "energiewende",
     "atomkraft",
@@ -180,12 +180,12 @@
     {
       "name": "agora-energiewende-news",
       "url": "https://www.agora-energiewende.de/news",
-      "status": "error",
-      "method": null,
+      "status": "ok",
+      "method": "html",
       "feed_url": null,
-      "error": "HTTPSConnectionPool(host='www.agora-energiewende.de', port=443): Read timed out. (read timeout=10)",
-      "items_found": 0,
-      "items_matched": 0
+      "error": null,
+      "items_found": 15,
+      "items_matched": 9
     },
     {
       "name": "energynews-pro",
@@ -245,7 +245,7 @@
       "feed_url": "https://www.energymonitor.ai/feed/",
       "error": null,
       "items_found": 10,
-      "items_matched": 7
+      "items_matched": 8
     },
     {
       "name": "euronews-green",
@@ -335,7 +335,7 @@
       "feed_url": "https://www.power-technology.com/feed/",
       "error": null,
       "items_found": 10,
-      "items_matched": 6
+      "items_matched": 5
     },
     {
       "name": "energylivenews",
@@ -368,7 +368,7 @@
       "items_matched": 0
     }
   ],
-  "count": 227,
+  "count": 236,
   "articles": [
     {
       "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
@@ -671,8 +671,8 @@
     {
       "title": "Making the most of every ray: The next chapter of solar and energy storage",
       "teaser": "The convergence of solar, storage and grid-supporting technologies is reshaping how clean electricity is generated, managed and delivered.",
-      "link": "https://www.power-technology.com/sponsored/making-the-most-of-every-ray-the-next-chapter-of-solar-and-energy-storage/",
-      "source": "power-technology",
+      "link": "https://www.energymonitor.ai/sponsored/making-the-most-of-every-ray-the-next-chapter-of-solar-and-energy-storage/",
+      "source": "energymonitor",
       "published": "2026-12-17T12:59:10+00:00",
       "matched_keywords": [
         "energy storage",
@@ -2478,6 +2478,98 @@
       "published": null,
       "matched_keywords": [
         "strompreis"
+      ]
+    },
+    {
+      "title": "Agora-Studie: Trend zu Wärmepumpen und E-Pkw ausbauen und Umstieg für alle erleichtern",
+      "teaser": "Wann rechnet sich die Elektrifizierung in Privathaushalten? Wo bestehen noch Kostenlücken? Und wie könnte die Bundesregierung die Rahmenbedingungen dort gezielt...",
+      "link": "https://www.agora-energiewende.de/aktuelles/agora-studie-trend-zu-waermepumpen-und-e-pkw-ausbauen-und-umstieg-fuer-alle-erleichtern",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "wärmepumpe"
+      ]
+    },
+    {
+      "title": "Stromnetze: Modernisierung von Betrieb und Planung kann Ausbaukosten für Verteilnetze deutlich senken",
+      "teaser": "Anfang November legen die Stromverteilnetzbetreiber ihre Ausbaupläne vor. Rund 250 Milliarden Euro kostet der Verteilnetzausbau bis 2045, wenn Betreiber weiter...",
+      "link": "https://www.agora-energiewende.de/aktuelles/stromnetze-modernisierung-von-betrieb-und-planung-kann-ausbaukosten-fuer-verteilnetze-deutlich-senken",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "stromnetz"
+      ]
+    },
+    {
+      "title": "Klimaneutrales Stromsystem 448",
+      "teaser": "8. Januar 2027, 10:00 - 11:30",
+      "link": "https://www.agora-energiewende.de/themen/klimaneutrales-stromsystem",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "klimaneutral"
+      ]
+    },
+    {
+      "title": "Netze für Strom, Wärme, Wasserstoff und CO₂ 102",
+      "teaser": "8. Januar 2027, 10:00 - 11:30",
+      "link": "https://www.agora-energiewende.de/themen/netze-fuer-strom-waerme-wasserstoff-und-co2",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "wasserstoff"
+      ]
+    },
+    {
+      "title": "Finanzierung der Klimaziele 88",
+      "teaser": "8. Januar 2027, 10:00 - 11:30",
+      "link": "https://www.agora-energiewende.de/themen/finanzierung-der-klimaziele",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "klima"
+      ]
+    },
+    {
+      "title": "Szenarien und klimapolitische Instrumente 160",
+      "teaser": "8. Januar 2027, 10:00 - 11:30",
+      "link": "https://www.agora-energiewende.de/themen/szenarien-und-klimapolitische-instrumente",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "klima"
+      ]
+    },
+    {
+      "title": "Bilanz des Energiejahres 2026 und Ausblick auf 2027",
+      "teaser": "Wie haben sich die Treibhausgasemissionen im Jahr 2026 entwickelt und warum? Welchen Einfluss hat die Preiskrise bei Öl und Gas auf die Energiewende und was ist...",
+      "link": "https://www.agora-energiewende.de/aktuelles/bilanz-des-energiejahres-2026-und-ausblick-auf-2027",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "emission",
+        "energiewende"
+      ]
+    },
+    {
+      "title": "Klimaneutral und zukunftsfähig: Mit moderner Industriepolitik unseren Wirtschaftsstandort resilient und innovativ gestalten",
+      "teaser": "Was entscheidet über Wettbewerbsfähigkeit und Innovationskraft von morgen und wie lässt sich der industrielle Kern Deutschlands erneuern?",
+      "link": "https://www.agora-energiewende.de/aktuelles/klimaneutral-und-zukunftsfaehig",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "klimaneutral"
+      ]
+    },
+    {
+      "title": "Photovoltaik- und Windflächenrechner",
+      "teaser": "Mit dem PV- und Windflächenrechner lassen sich Flächen ermitteln, die für die Nutzung von PV- Freiflächen- und Windenergie geeignet sind.",
+      "link": "https://www.agora-energiewende.de/daten-tools/photovoltaik-und-windflaechenrechner",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "photovoltaik",
+        "pv"
       ]
     },
     {
