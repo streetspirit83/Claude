@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:45:08+00:00",
+  "generated_at": "2026-12-26T17:53:18+00:00",
   "keyword_filter": [
     "energiewende",
     "atomkraft",
@@ -180,12 +180,12 @@
     {
       "name": "agora-energiewende-news",
       "url": "https://www.agora-energiewende.de/news",
-      "status": "error",
-      "method": null,
+      "status": "ok",
+      "method": "html",
       "feed_url": null,
-      "error": "HTTPSConnectionPool(host='www.agora-energiewende.de', port=443): Read timed out. (read timeout=10)",
-      "items_found": 0,
-      "items_matched": 0
+      "error": null,
+      "items_found": 15,
+      "items_matched": 9
     },
     {
       "name": "energynews-pro",
@@ -368,8 +368,18 @@
       "items_matched": 0
     }
   ],
-  "count": 214,
+  "count": 223,
   "articles": [
+    {
+      "title": "Wie Berlin Juliwärme in den Januar verschiebt",
+      "teaser": "In Berlin-Adlershof entsteht Deutschlands größter Wärmespeicher. Ab Januar 2027 bohrt die BTB Energie 400 Meter tief, um regenerative Sommerwärme aus Altholz im Sandstein zu lagern – und im Winter ins Fernwärmenetz zu speisen. Ein…",
+      "link": "https://www.energiezukunft.eu/erneuerbare-energien/waermewende/wie-berlin-juliwaerme-in-den-januar-verschiebt",
+      "source": "energiezukunft",
+      "published": "2026-12-26T05:00:00+00:00",
+      "matched_keywords": [
+        "speicher"
+      ]
+    },
     {
       "title": "Kleinsterzeugungsanlagen: 10 Kilowatt als Steckersolar?",
       "teaser": "pv+: Mit der VDE-AR-N 4105 gibt es eine neue Klasse von Anlagen, deren Leistung am Netzanschluss auf 800 Watt begrenzt ist, doch hinter dem Wechselrichter keine Leistungsbegrenzung vorsieht. Wie sinnvoll ist es für Haushalte, mit…",
@@ -2230,16 +2240,6 @@
       ]
     },
     {
-      "title": "Industrielle Wärmewende – Abwärme für die Papierproduktion",
-      "teaser": "Im EU-Projekt PUSH2HEAT erschließt eine Hochtemperatur-Wärmepumpe industrielle Abwärme für die Papierproduktion. Die Anlage zeigt, wie sich Prozesswärme effizienter bereitstellen und der Einsatz fossiler Energieträger reduzieren lässt.",
-      "link": "https://www.energiezukunft.eu/erneuerbare-energien/waermewende/industrielle-waermewende-abwaerme-fuer-die-papierproduktion",
-      "source": "energiezukunft",
-      "published": "2026-11-02T05:04:00+00:00",
-      "matched_keywords": [
-        "wärmepumpe"
-      ]
-    },
-    {
       "title": "CLEW Webinar: End to Orbán’s rule? What Hungary’s elections mean for climate and energy policy",
       "teaser": "CLEW Webinar: End to Orbán’s rule? What Hungary’s elections mean for climate and energy policy waiyilam Tue, 24 Mar 2026 - 16:29 8 April 2026 at 16.00-17.30 CEST Berlin Journalists sign-ups are closed&nbsp; Hungarians will head to the…",
       "link": "https://www.cleanenergywire.org/webinar/clew-webinar-end-orbans-rule-what-hungarys-elections-mean-climate-and-energy-policy",
@@ -2327,6 +2327,98 @@
       "published": null,
       "matched_keywords": [
         "strompreis"
+      ]
+    },
+    {
+      "title": "Agora-Studie: Trend zu Wärmepumpen und E-Pkw ausbauen und Umstieg für alle erleichtern",
+      "teaser": "Wann rechnet sich die Elektrifizierung in Privathaushalten? Wo bestehen noch Kostenlücken? Und wie könnte die Bundesregierung die Rahmenbedingungen dort gezielt...",
+      "link": "https://www.agora-energiewende.de/aktuelles/agora-studie-trend-zu-waermepumpen-und-e-pkw-ausbauen-und-umstieg-fuer-alle-erleichtern",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "wärmepumpe"
+      ]
+    },
+    {
+      "title": "Stromnetze: Modernisierung von Betrieb und Planung kann Ausbaukosten für Verteilnetze deutlich senken",
+      "teaser": "Anfang November legen die Stromverteilnetzbetreiber ihre Ausbaupläne vor. Rund 250 Milliarden Euro kostet der Verteilnetzausbau bis 2045, wenn Betreiber weiter...",
+      "link": "https://www.agora-energiewende.de/aktuelles/stromnetze-modernisierung-von-betrieb-und-planung-kann-ausbaukosten-fuer-verteilnetze-deutlich-senken",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "stromnetz"
+      ]
+    },
+    {
+      "title": "Klimaneutrales Stromsystem 448",
+      "teaser": "8. Januar 2027, 10:30 - 12:00",
+      "link": "https://www.agora-energiewende.de/themen/klimaneutrales-stromsystem",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "klimaneutral"
+      ]
+    },
+    {
+      "title": "Netze für Strom, Wärme, Wasserstoff und CO₂ 102",
+      "teaser": "8. Januar 2027, 10:30 - 12:00",
+      "link": "https://www.agora-energiewende.de/themen/netze-fuer-strom-waerme-wasserstoff-und-co2",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "wasserstoff"
+      ]
+    },
+    {
+      "title": "Finanzierung der Klimaziele 88",
+      "teaser": "8. Januar 2027, 10:30 - 12:00",
+      "link": "https://www.agora-energiewende.de/themen/finanzierung-der-klimaziele",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "klima"
+      ]
+    },
+    {
+      "title": "Szenarien und klimapolitische Instrumente 160",
+      "teaser": "8. Januar 2027, 10:30 - 12:00",
+      "link": "https://www.agora-energiewende.de/themen/szenarien-und-klimapolitische-instrumente",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "klima"
+      ]
+    },
+    {
+      "title": "Bilanz des Energiejahres 2026 und Ausblick auf 2027",
+      "teaser": "Wie haben sich die Treibhausgasemissionen im Jahr 2026 entwickelt und warum? Welchen Einfluss hat die Preiskrise bei Öl und Gas auf die Energiewende und was ist...",
+      "link": "https://www.agora-energiewende.de/aktuelles/bilanz-des-energiejahres-2026-und-ausblick-auf-2027",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "emission",
+        "energiewende"
+      ]
+    },
+    {
+      "title": "Klimaneutral und zukunftsfähig: Mit moderner Industriepolitik unseren Wirtschaftsstandort resilient und innovativ gestalten",
+      "teaser": "Was entscheidet über Wettbewerbsfähigkeit und Innovationskraft von morgen und wie lässt sich der industrielle Kern Deutschlands erneuern?",
+      "link": "https://www.agora-energiewende.de/aktuelles/klimaneutral-und-zukunftsfaehig",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "klimaneutral"
+      ]
+    },
+    {
+      "title": "Photovoltaik- und Windflächenrechner",
+      "teaser": "Mit dem PV- und Windflächenrechner lassen sich Flächen ermitteln, die für die Nutzung von PV- Freiflächen- und Windenergie geeignet sind.",
+      "link": "https://www.agora-energiewende.de/daten-tools/photovoltaik-und-windflaechenrechner",
+      "source": "agora-energiewende-news",
+      "published": null,
+      "matched_keywords": [
+        "photovoltaik",
+        "pv"
       ]
     },
     {
