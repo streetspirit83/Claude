@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:20:18+00:00",
+  "generated_at": "2027-01-01T12:00:17+00:00",
   "keyword_filter": [
     "energiewende",
     "atomkraft",
@@ -200,12 +200,12 @@
     {
       "name": "montelnews",
       "url": "https://www.montelnews.com",
-      "status": "ok",
-      "method": "html",
+      "status": "error",
+      "method": null,
       "feed_url": null,
-      "error": null,
-      "items_found": 15,
-      "items_matched": 11
+      "error": "403 Client Error: Forbidden for url: https://www.montelnews.com/",
+      "items_found": 0,
+      "items_matched": 0
     },
     {
       "name": "rechargenews",
@@ -275,7 +275,7 @@
       "feed_url": "https://www.ft.com/energy?format=rss",
       "error": null,
       "items_found": 25,
-      "items_matched": 3
+      "items_matched": 5
     },
     {
       "name": "reuters-energy",
@@ -368,8 +368,28 @@
       "items_matched": 0
     }
   ],
-  "count": 221,
+  "count": 212,
   "articles": [
+    {
+      "title": "Fiji to turn cemeteries into solar farms",
+      "teaser": "City graveyards offer promising sites for power generation for industry, says minister",
+      "link": "https://www.ft.com/content/aa8f8209-6896-411e-b60c-175417ec71b2?syn-25a6b1a6=1",
+      "source": "ft-energy",
+      "published": "2027-01-01T11:00:09+00:00",
+      "matched_keywords": [
+        "solar"
+      ]
+    },
+    {
+      "title": "British households on track to use just 6% less gas in 10 years in net zero blow",
+      "teaser": "Forecast poses questions for government’s strategy on heating and security of gas supplies",
+      "link": "https://www.ft.com/content/94a616ab-68a1-4012-b120-a9d334687a01?syn-25a6b1a6=1",
+      "source": "ft-energy",
+      "published": "2027-01-01T05:00:09+00:00",
+      "matched_keywords": [
+        "net zero"
+      ]
+    },
     {
       "title": "Jahresrückblick 2026: Dunkelflaute lässt Strompreis auf Höchstwert von 994,19 Euro pro Megawattstunde steigen",
       "teaser": "Der Strompreis in den Spitzenlastzeiten lag am Donnerstag bei 786,69 Euro pro Megawattstunde, was Montel zufolge der höchste Wert seit Bestehen der deutsch-luxemburgischen Gebotszone ist. Der Durchschnittspreis für den ganzen Tag betrug…",
@@ -2407,121 +2427,6 @@
       "matched_keywords": [
         "photovoltaik",
         "pv"
-      ]
-    },
-    {
-      "title": "Nordic spot power price’s 2026 average hits 4-year high",
-      "teaser": "(Montel) The Nordic system price rose to its highest average level since 2022 this year, buoyed by dry weather and soaring gas prices, but could fall next year if weather normalises and nuclear supply increases, an analyst said.",
-      "link": "https://www.montelnews.com/news/nordic-spot-power-prices-2026-average-hits-4-year-high/3533935",
-      "source": "montelnews",
-      "published": null,
-      "matched_keywords": [
-        "gas price",
-        "nuclear",
-        "power price"
-      ]
-    },
-    {
-      "title": "Italy subsidy offers little relief, risks distortions – analysts",
-      "teaser": "EDF braced for record cuts to nuclear output in 2026. Instead, France’s hottest summer on record reduced the need to dial down its reactors by a third.",
-      "link": "https://www.montelnews.com/news/italy-subsidy-offers-little-relief-risks-distortions-analysts/3533931",
-      "source": "montelnews",
-      "published": null,
-      "matched_keywords": [
-        "nuclear",
-        "subsid"
-      ]
-    },
-    {
-      "title": "EU gas stocks to end 2026 at 2nd lowest, further records forecast",
-      "teaser": "EDF braced for record cuts to nuclear output in 2026. Instead, France’s hottest summer on record reduced the need to dial down its reactors by a third.",
-      "link": "https://www.montelnews.com/news/eu-gas-stocks-to-end-2026-at-2nd-lowest-further-records-forecast/3533800",
-      "source": "montelnews",
-      "published": null,
-      "matched_keywords": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "Greece negative power prices nearly triple in 2026",
-      "teaser": "EDF braced for record cuts to nuclear output in 2026. Instead, France’s hottest summer on record reduced the need to dial down its reactors by a third.",
-      "link": "https://www.montelnews.com/news/greece-negative-power-prices-nearly-triple-in-2026/3533766",
-      "source": "montelnews",
-      "published": null,
-      "matched_keywords": [
-        "nuclear",
-        "power price"
-      ]
-    },
-    {
-      "title": "Storage, flexibility could cut German need for gas plants – study",
-      "teaser": "EDF braced for record cuts to nuclear output in 2026. Instead, France’s hottest summer on record reduced the need to dial down its reactors by a third.",
-      "link": "https://www.montelnews.com/news/storage-flexibility-could-cut-german-need-for-gas-plants-study/3533438",
-      "source": "montelnews",
-      "published": null,
-      "matched_keywords": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "Four lessons that shaped Europe’s energy markets in 2026",
-      "teaser": "EDF braced for record cuts to nuclear output in 2026. Instead, France’s hottest summer on record reduced the need to dial down its reactors by a third.",
-      "link": "https://www.montelnews.com/news/four-lessons-that-shaped-europes-energy-markets-in-2026/3528273",
-      "source": "montelnews",
-      "published": null,
-      "matched_keywords": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "Demand and renewables reshape France’s nuclear pulse",
-      "teaser": "EDF braced for record cuts to nuclear output in 2026. Instead, France’s hottest summer on record reduced the need to dial down its reactors by a third.",
-      "link": "https://www.montelnews.com/news/demand-and-renewables-reshape-frances-nuclear-pulse/3527282",
-      "source": "montelnews",
-      "published": null,
-      "matched_keywords": [
-        "nuclear",
-        "renewable"
-      ]
-    },
-    {
-      "title": "EU LNG imports hit 10-month high on strong demand",
-      "teaser": "FOLLOW US X LinkedIn Bluesky Newsletter",
-      "link": "https://www.montelnews.com/news/eu-lng-imports-hit-10-month-high-on-strong-demand/3533322",
-      "source": "montelnews",
-      "published": null,
-      "matched_keywords": [
-        "lng"
-      ]
-    },
-    {
-      "title": "LNG vessel attacks around Strait of Hormuz double in December",
-      "teaser": "FOLLOW US X LinkedIn Bluesky Newsletter",
-      "link": "https://www.montelnews.com/news/lng-vessel-attacks-around-strait-of-hormuz-double-in-december/3532967",
-      "source": "montelnews",
-      "published": null,
-      "matched_keywords": [
-        "lng"
-      ]
-    },
-    {
-      "title": "EU Council aims to agree position on ETS reforms in March",
-      "teaser": "FOLLOW US X LinkedIn Bluesky Newsletter",
-      "link": "https://www.montelnews.com/news/eu-council-aims-to-agree-position-on-ets-reforms-in-march/3532771",
-      "source": "montelnews",
-      "published": null,
-      "matched_keywords": [
-        "ets"
-      ]
-    },
-    {
-      "title": "Qatari LNG exports hold firm despite fresh vessel attacks",
-      "teaser": "FOLLOW US X LinkedIn Bluesky Newsletter",
-      "link": "https://www.montelnews.com/news/qatari-lng-exports-hold-firm-despite-fresh-vessel-attacks/3532481",
-      "source": "montelnews",
-      "published": null,
-      "matched_keywords": [
-        "lng"
       ]
     },
     {
